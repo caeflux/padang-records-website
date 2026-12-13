@@ -188,7 +188,7 @@ function syncCounts(html, n) {
 function renderPage(template, page, lang, dict, stats, byAlbum, bySlug, store) {
   template = template
     .replace('<meta property="og:image" content="https://padangrecords.net/img/logo-full.png" />',
-             '<meta property="og:image" content="https://padangrecords.net/img/og-padang.jpg" />\n<meta property="og:image:width" content="1200" />\n<meta property="og:image:height" content="630" />')
+             '<meta property="og:image" content="https://padangrecords.net/img/og-padang.jpg?v=2" />\n<meta property="og:image:width" content="1200" />\n<meta property="og:image:height" content="630" />')
     .replace('<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />');
   template = template.replace(/href="\.\/index\.html(#[^"]*)?"/g, (m, h) => `href="./${h || ''}"`);
   const key = page.replace(/\.html$/, '');
@@ -846,7 +846,7 @@ ${layout.blocks}
   const desc = `${sentence} ${LAB_LISTEN[lang]}`;
   let head = '<head>\n' + layout.headBase
     .replace(/<meta property="og:type" content="[^"]*"/, '<meta property="og:type" content="music.song"')
-    .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${scArt(e.artwork, 't500x500') || BASE + '/img/og-padang.jpg'}"`)
+    .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${scArt(e.artwork, 't500x500') || BASE + '/img/og-padang.jpg?v=2'}"`)
     .replace(/<meta property="og:image:width" content="[^"]*" \/>\n?<meta property="og:image:height" content="[^"]*" \/>\n?/, e.artwork ? '<meta property="og:image:width" content="500" />\n<meta property="og:image:height" content="500" />\n' : '$&')
     .replace(/<meta name="twitter:card" content="[^"]*"/, e.artwork ? '<meta name="twitter:card" content="summary"' : '$&');
   head = seoHead(head, { title, desc, urls, lang, extraHead: [
@@ -1083,7 +1083,7 @@ ${layout.pcomp}
   const desc = `${excerpt(bio, 120)} ${t(dict, 'ar_desc_suffix', lang)}`;
   let head = '<head>\n' + layout.headBase
     .replace(/<meta property="og:type" content="[^"]*"/, '<meta property="og:type" content="profile"')
-    .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${photoAbs || BASE + '/img/og-padang.jpg'}"`);
+    .replace(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${photoAbs || BASE + '/img/og-padang.jpg?v=2'}"`);
   head = seoHead(head, { title, desc, urls, lang, extraHead: [
     artistJsonLd(a, urls[lang], photoAbs, bio, albums),
     breadcrumbLd(lang, [{ name: t(dict, 'nav_roster', lang) || 'Roster', item: urlOf('roster.html', lang) }, { name: a.n, item: urls[lang] }])

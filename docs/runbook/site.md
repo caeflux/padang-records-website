@@ -198,7 +198,7 @@ p.write_text(s, encoding="utf-8")
 | `i18n-bios.js` | Bios EN/ES/DE/FR/JA (PT é a fonte, em `roster.html`) |
 | `i18n-extra.js` | Eventos, Lab, demo, loja (`store_*`), linha do tempo |
 | `i18n-lab.js` | Títulos dos episódios (`ep<N>_t`) |
-| `img/artists/`, `img/hero.jpg`, `img/logo-full.png`, `img/padang-logo.png` | Fotos, hero, logos (o `padang-logo.png` está achatado; a coroa oficial é 1,70:1) |
+| `img/artists/`, `img/hero.jpg`, `img/logo-full.png`, `img/logo.svg`, `img/padang-logo.png`, `img/og-padang.jpg` | Fotos, hero, logos. Os logos saem do original do Drive (`Arquivos Padang/Marketing/PADANG LOGO/padang white2.png`, 5000 px; coroa 1,70:1, lockup empilhado 1,44:1), nunca de redesenho. Imagem tem cache de 30 dias `immutable`: ao trocar uma no mesmo nome, suba o `?v=` em todas as referências |
 | `fotos artistas/<slug>/` | Onde o Carlos deixa fotos e bios originais (entrada, não é servido) |
 | `en/ es/ de/ fr/ ja/`, `release/`, `artists/`, `lab/`, `sitemap.xml`, `robots.txt` | **Gerados** |
 | `admin/` | Área restrita (login Supabase com allowlist): relatórios e royalties a partir do CSV do Bandcamp, insights, checklist, e `demos.html` + `demos.js` + `demos.css` + `demo-reply.php` (triagem e resposta de demos). Sem GA/Pixel, noindex |

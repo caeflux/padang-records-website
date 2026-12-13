@@ -42,7 +42,7 @@ $OG_PANEL = 'Gift panel · Padang Records';
 
 $title = 'A gift · Padang Records';
 $desc  = 'save your ears from sameness.';
-$img   = $SITE . '/img/og-padang.jpg';
+$img   = $SITE . '/img/og-padang.jpg?v=2';
 $imgW  = 1200;
 $imgH  = 630;
 $card  = 'summary_large_image';
