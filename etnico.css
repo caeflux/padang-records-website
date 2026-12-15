@@ -39,16 +39,17 @@ nav ul a::before,nav.open ul a::before{content:""!important;display:inline-block
 
 /* ── home: preto, casa na névoa, coroa oficial ── */
 .hero .hb{background:#000!important}
-.hero .hb::before{background:url(/img/templo-hero.jpg) center calc(100% - 4vh)/min(1800px,125vw) auto no-repeat!important;filter:none!important;opacity:.95!important}
-.hero:has(.hb)::after{background:radial-gradient(ellipse 70% 60% at 50% 40%,transparent 0%,rgba(0,0,0,.35) 70%,#000 100%)!important}
-.hero:has(.hb) .ct{transform:translateY(-8vh)}
+.hero .hb::before{background:url(/img/templo-hero.jpg?v=2) center bottom/max(100%,200vh) auto no-repeat!important;filter:none!important;opacity:1!important}
+.hero:has(.hb)::after{background:radial-gradient(ellipse 85% 70% at 50% 45%,transparent 0%,rgba(0,0,0,.2) 75%,rgba(0,0,0,.7) 100%)!important}
+.hero:has(.hb){min-height:0!important;height:clamp(560px,80vh,820px);align-items:flex-start!important;padding-top:calc(65px + clamp(40px,7vh,80px))!important}
+.hero:has(.hb) .ct{transform:none}
 .hero:has(.hb) .pl::after{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);margin-left:4px}
 .hero:has(.hb) h1{font-size:0!important;line-height:0!important;letter-spacing:0!important;margin:0 auto!important;width:min(300px,52vw);aspect-ratio:1.697;-webkit-mask:url(/img/logo.svg?v=2) center/contain no-repeat;mask:url(/img/logo.svg?v=2) center/contain no-repeat;background-color:var(--ink)!important;filter:drop-shadow(0 6px 30px rgba(0,0,0,.9))}
 .hero:has(.hb) h1::after{display:none}
 .hero:has(.hb) .tg{margin-top:34px!important;letter-spacing:.5em!important;font-size:11px!important}
 @media(max-width:720px){
-  .hero .hb::before{background-size:auto max(300px,40vh)!important;background-position:52% calc(100% - 12vh)!important}
-  .hero:has(.hb) .ct{transform:translateY(-10vh)}
+  .hero .hb::before{background-size:auto max(190px,25vh)!important;background-position:50% 100%!important}
+  .hero:has(.hb){height:auto;min-height:0!important;padding-top:calc(56px + 9vh)!important;padding-bottom:calc(max(190px,25vh) + 8px)!important}
 }
 
 /* ── títulos de seção: losango + caixa alta espaçada + linha de triângulos (o único ornamento repetido) ── */
@@ -69,3 +70,6 @@ nav ul a::before,nav.open ul a::before{content:""!important;display:inline-block
 /* ── fita de nomes e rodapé: losango no lugar da estrela ── */
 .tkr .tp span::after{content:""!important;width:9px;height:9px;background:var(--gold);transform:rotate(45deg);opacity:.7}
 footer .mt{color:var(--ink-dim)!important;font-family:'JetBrains Mono',monospace!important;text-transform:uppercase!important;letter-spacing:.42em!important;font-size:10px!important;opacity:1!important}
+
+/* ── respiro entre seções: menos vão (pedido de 15/12) ── */
+@media(min-width:721px){section{padding-top:72px;padding-bottom:72px}}
