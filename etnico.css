@@ -37,19 +37,16 @@ nav ul a::before,nav.open ul a::before{content:""!important;display:inline-block
 .hero .tg span,.hero .tg b{color:var(--ink)!important}
 .hero .bl{opacity:.06!important}
 
-/* ── home: preto, casa na névoa, coroa oficial ── */
+/* ── home: só a foto da casa, inteira, sem coroa por cima (15/12: "deixamos só a foto da house ali de forma completa") ── */
+.hero:has(.hb){min-height:0!important;height:clamp(420px,66vh,760px)!important;padding:0!important;background:#000!important}
 .hero .hb{background:#000!important}
-.hero .hb::before{background:url(/img/templo-hero.jpg?v=2) center bottom/max(100%,200vh) auto no-repeat!important;filter:none!important;opacity:1!important}
-.hero:has(.hb)::after{background:radial-gradient(ellipse 85% 70% at 50% 45%,transparent 0%,rgba(0,0,0,.2) 75%,rgba(0,0,0,.7) 100%)!important}
-.hero:has(.hb){min-height:0!important;height:clamp(560px,80vh,820px);align-items:flex-start!important;padding-top:calc(65px + clamp(40px,7vh,80px))!important}
-.hero:has(.hb) .ct{transform:none}
-.hero:has(.hb) .pl::after{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);margin-left:4px}
-.hero:has(.hb) h1{font-size:0!important;line-height:0!important;letter-spacing:0!important;margin:0 auto!important;width:min(300px,52vw);aspect-ratio:1.697;-webkit-mask:url(/img/logo.svg?v=2) center/contain no-repeat;mask:url(/img/logo.svg?v=2) center/contain no-repeat;background-color:var(--ink)!important;filter:drop-shadow(0 6px 30px rgba(0,0,0,.9))}
-.hero:has(.hb) h1::after{display:none}
-.hero:has(.hb) .tg{margin-top:34px!important;letter-spacing:.5em!important;font-size:11px!important}
+.hero .hb::before{inset:65px 0 0 0!important;background:url(/img/templo-hero.jpg?v=3) center/cover no-repeat!important;filter:none!important;opacity:1!important}
+.hero:has(.hb)::after{background:linear-gradient(180deg,rgba(0,0,0,0) 80%,#000 100%)!important}
+.hero:has(.hb) .bl{display:none!important}
+.hero:has(.hb) .ct{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}   /* título e lema ficam só para leitor de tela e busca */
 @media(max-width:720px){
-  .hero .hb::before{background-size:auto max(190px,25vh)!important;background-position:50% 100%!important}
-  .hero:has(.hb){height:auto;min-height:0!important;padding-top:calc(56px + 9vh)!important;padding-bottom:calc(max(190px,25vh) + 8px)!important}
+  .hero:has(.hb){height:calc(56px + 46vw)!important}
+  .hero .hb::before{inset:56px 0 0 0!important;background-size:auto 100%!important;background-position:53% 50%!important}
 }
 
 /* ── títulos de seção: losango + caixa alta espaçada + linha de triângulos (o único ornamento repetido) ── */
