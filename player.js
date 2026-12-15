@@ -26,7 +26,7 @@
   }
   function src(id) {
     return 'https://bandcamp.com/EmbeddedPlayer/album=' + id +
-      '/size=large/bgcol=0e0c0a/linkcol=c4ff3d/tracklist=true/artwork=none/transparent=true/';
+      '/size=large/bgcol=0e0c0a/linkcol=d9d2c0/tracklist=true/artwork=none/transparent=true/';
   }
 
   function restore() {

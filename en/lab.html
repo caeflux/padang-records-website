@@ -38,7 +38,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&family=Major+Mono+Display&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0908;--bg-2:#141210;--bg-3:#1d1a16;--ink:#e8e3d6;--ink-dim:#9a958b;--neon-1:#c4ff3d;--neon-2:#3a3633;--neon-3:#7a7569;--neon-4:#8a7a55;--sc:#ff5500}
+:root{--bg:#0a0908;--bg-2:#141210;--bg-3:#1d1a16;--ink:#e8e3d6;--ink-dim:#9a958b;--neon-1:#d9d2c0;--neon-2:#3a3633;--neon-3:#7a7569;--neon-4:#8a7a55;--sc:#ff5500}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--ink);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0,rgba(255,255,255,0) 3px,rgba(0,0,0,.18) 3px,rgba(0,0,0,.18) 4px);mix-blend-mode:multiply}
@@ -48,11 +48,11 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 *:focus{outline:none}
 
 /* ── Custom scrollbar: neon green on hover ── */
-html{scrollbar-width:thin;scrollbar-color:rgba(196,255,61,.35) transparent}
+html{scrollbar-width:thin;scrollbar-color:rgba(217,210,192,.35) transparent}
 *::-webkit-scrollbar{width:10px;height:10px}
 *::-webkit-scrollbar-track{background:transparent}
-*::-webkit-scrollbar-thumb{background:rgba(196,255,61,.22);border-radius:6px;border:2px solid transparent;background-clip:padding-box;transition:background .25s}
-*::-webkit-scrollbar-thumb:hover{background:var(--neon-1);background-clip:padding-box;box-shadow:0 0 10px rgba(196,255,61,.55)}
+*::-webkit-scrollbar-thumb{background:rgba(217,210,192,.22);border-radius:6px;border:2px solid transparent;background-clip:padding-box;transition:background .25s}
+*::-webkit-scrollbar-thumb:hover{background:var(--neon-1);background-clip:padding-box;box-shadow:none}
 *::-webkit-scrollbar-corner{background:transparent}
 a:focus-visible,button:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--neon-1);outline-offset:3px;border-radius:2px}
 /* ── Reduced motion: kill non-essential animation ── */
@@ -61,7 +61,7 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible,[tabindex]:fo
 }
 
 
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;backdrop-filter:blur(14px);background:rgba(7,7,16,.55);border-bottom:1px solid rgba(196,255,61,.12)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;backdrop-filter:blur(14px);background:rgba(7,7,16,.55);border-bottom:1px solid rgba(217,210,192,.12)}
 nav .lg-img{height:36px;width:auto;display:block;opacity:.92;transition:opacity .2s,transform .25s}nav a:hover .lg-img{opacity:1;transform:scale(1.03)}@media(max-width:980px){nav .lg-img{height:30px}}@media(max-width:420px){nav .lg-img{height:24px}}
 nav ul{display:flex;gap:14px;list-style:none;flex-wrap:nowrap}
 @media(max-width:1280px){nav ul{gap:12px}nav{font-size:10.5px;letter-spacing:.14em}}
@@ -77,7 +77,7 @@ nav ul a::before{content:"//";color:var(--neon-2);margin-right:5px;opacity:.35}
 .bl b:nth-child(3){width:60vw;height:60vw;left:20%;bottom:-25%;background:radial-gradient(circle,var(--sc),transparent 65%);animation-delay:-14s}
 @keyframes fl{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(60px,-40px) scale(1.1)}66%{transform:translate(-50px,40px) scale(.95)}}
 .hero .ct{position:relative;z-index:2;text-align:center;max-width:1100px}
-.hero .lbl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--neon-1);margin-bottom:24px;display:inline-block;border:1px solid rgba(196,255,61,.4);padding:8px 16px;border-radius:999px}
+.hero .lbl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--neon-1);margin-bottom:24px;display:inline-block;border:1px solid rgba(217,210,192,.4);padding:8px 16px;border-radius:999px}
 .hero h1{font-family:'Major Mono Display',monospace;font-size:clamp(48px,9vw,140px);line-height:.9;letter-spacing:-.02em;text-transform:lowercase;background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--neon-1) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .hero .tg{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--ink-dim);margin-top:24px}
 .hero .tg span{color:var(--neon-1)}
@@ -101,10 +101,10 @@ section{position:relative;padding:80px 32px;z-index:2}
 .full .frm iframe{display:block;border:0;width:100%;height:520px;background:#181a1b}
 
 /* ── news: label milestone feature ── */
-.news{max-width:1100px;margin:0 auto;border:1px solid rgba(255,122,24,.35);background:rgba(13,13,26,.6);padding:36px;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
+.news{max-width:1100px;margin:0 auto;border:1px solid rgba(181,100,63,.35);background:rgba(13,13,26,.6);padding:36px;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
 .news .txt p{font-size:15.5px;line-height:1.75;font-weight:300;color:var(--ink);margin-bottom:18px;max-width:640px}
 .news .txt p b{color:var(--neon-1);font-weight:500}
-.news .quote{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;color:#ff7a18;border-left:2px solid #ff7a18;padding-left:16px;line-height:1.8;margin-top:26px}
+.news .quote{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;color:#b5643f;border-left:2px solid #b5643f;padding-left:16px;line-height:1.8;margin-top:26px}
 .news .emb{border:1px solid rgba(255,255,255,.1)}
 .news .emb iframe{display:block;border:0;width:100%;height:400px;background:#181a1b}
 .news .emb .lk{display:flex;justify-content:flex-end;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
@@ -119,8 +119,8 @@ section{position:relative;padding:80px 32px;z-index:2}
 .eps{max-width:1400px;margin:0 auto}
 .eps .gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:32px}
 .ep{position:relative;border:1px solid rgba(255,255,255,.08);background:rgba(13,13,26,.6);transition:transform .3s,border-color .3s,box-shadow .3s;overflow:hidden;display:flex;flex-direction:column}
-.ep:hover{transform:translateY(-4px);border-color:var(--neon-1);box-shadow:0 20px 60px -20px rgba(196,255,61,.3)}
-.ep .num-tag{position:absolute;top:14px;right:14px;z-index:2;background:rgba(7,7,16,.85);border:1px solid rgba(196,255,61,.4);padding:6px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:var(--neon-1);text-transform:uppercase;font-weight:700}
+.ep:hover{transform:translateY(-4px);border-color:var(--neon-1);box-shadow:none}
+.ep .num-tag{position:absolute;top:14px;right:14px;z-index:2;background:rgba(7,7,16,.85);border:1px solid rgba(217,210,192,.4);padding:6px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:var(--neon-1);text-transform:uppercase;font-weight:700}
 .ep .head{padding:24px 22px 18px;border-bottom:1px solid rgba(255,255,255,.06)}
 .ep .head .artist{font-family:'Major Mono Display',monospace;font-size:24px;text-transform:lowercase;letter-spacing:-.01em;color:var(--ink);line-height:1}
 .ep .head .title{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;color:var(--ink-dim);text-transform:uppercase;margin-top:8px;line-height:1.4}
@@ -130,7 +130,7 @@ section{position:relative;padding:80px 32px;z-index:2}
 .ep .ft{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-dim);border-top:1px solid rgba(255,255,255,.06)}
 .ep .ft a{color:var(--neon-1);transition:opacity .2s}
 .ep .ft a:hover{opacity:.7}
-.ep.live{border-color:rgba(255,43,214,.3)}
+.ep.live{border-color:rgba(143,74,50,.3)}
 .ep.live .num-tag{border-color:var(--neon-2);color:var(--neon-2)}
 .ep .live-tag{display:inline-block;background:var(--neon-2);color:var(--bg);padding:2px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;margin-top:8px}
 
@@ -149,7 +149,7 @@ footer .mt{margin-top:24px;font-family:'Major Mono Display',monospace;font-size:
 
 .lang-switch{display:flex;gap:2px;margin-left:16px;align-items:center}
 .lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
-.lang-switch button:hover{color:var(--ink);border-color:rgba(196,255,61,.4)}
+.lang-switch button:hover{color:var(--ink);border-color:rgba(217,210,192,.4)}
 .lang-switch button.on{background:var(--neon-1);color:var(--bg);border-color:var(--neon-1)}
 @media(max-width:980px){.lang-switch{display:none}}
 
@@ -163,13 +163,13 @@ body.nav-open{overflow:hidden}
   nav{padding:10px 14px;flex-wrap:nowrap}
   nav .nbg{display:inline-flex}
   nav ul{display:none}
-  nav.open ul{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;position:fixed;top:56px;left:0;right:0;bottom:0;background:rgba(7,7,16,.97);backdrop-filter:blur(24px);padding:4px 20px 24px;z-index:100;overflow-x:hidden;overflow-y:auto;border-top:1px solid rgba(196,255,61,.12);-webkit-overflow-scrolling:touch}
+  nav.open ul{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;position:fixed;top:56px;left:0;right:0;bottom:0;background:rgba(7,7,16,.97);backdrop-filter:blur(24px);padding:4px 20px 24px;z-index:100;overflow-x:hidden;overflow-y:auto;border-top:1px solid rgba(217,210,192,.12);-webkit-overflow-scrolling:touch}
   nav.open ul li{width:100%;border-bottom:1px solid rgba(255,255,255,.06)}
   nav.open ul a{display:flex;align-items:center;padding:14px 4px;font-size:13px;letter-spacing:.22em;min-height:44px;opacity:1}
   nav.open ul a::before{margin-right:8px}
   /* lang-switch flows INSIDE the menu (not fixed) — last in the visual stack */
   .lang-switch{display:none}
-  nav.open .lang-switch{display:flex;flex-wrap:wrap;gap:6px;padding:20px 0 8px;margin-top:8px;justify-content:center;position:fixed;left:20px;right:20px;bottom:0;background:linear-gradient(180deg,transparent 0,rgba(7,7,16,.85) 30%,rgba(7,7,16,.98));backdrop-filter:blur(12px);z-index:101;border-top:1px solid rgba(196,255,61,.12)}
+  nav.open .lang-switch{display:flex;flex-wrap:wrap;gap:6px;padding:20px 0 8px;margin-top:8px;justify-content:center;position:fixed;left:20px;right:20px;bottom:0;background:linear-gradient(180deg,transparent 0,rgba(7,7,16,.85) 30%,rgba(7,7,16,.98));backdrop-filter:blur(12px);z-index:101;border-top:1px solid rgba(217,210,192,.12)}
   nav.open .lang-switch button{padding:8px 12px;font-size:10px;min-width:38px;min-height:36px;letter-spacing:.18em}
   /* enough bottom padding so last items show above lang-switch */
   nav.open ul{padding-bottom:90px}
@@ -270,6 +270,7 @@ document.addEventListener('click', function(e){
 }, true);
 </script>
 <script src="/track.js" defer></script>
+<link rel="stylesheet" href="/etnico.css?v=1" />
 </head>
 <body>
 
@@ -309,7 +310,7 @@ document.addEventListener('click', function(e){
 
   <div class="full">
     <div class="frm">
-      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/816483918&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" loading="lazy" title="Padang Lab Series — full playlist"></iframe>
+      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/816483918&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" loading="lazy" title="Padang Lab Series — full playlist"></iframe>
     </div>
   </div>
 </section>
@@ -324,7 +325,7 @@ document.addEventListener('click', function(e){
       <p class="quote" data-i18n="lab_news2_quote">"The valley switched off the light.<br>The floor never asked for it back."</p>
     </div>
     <div class="emb">
-      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2396895201&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" loading="lazy" title="Padang Lab Series EP.24 — VORG live at Arkana Festival"></iframe>
+      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2396895201&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" loading="lazy" title="Padang Lab Series EP.24 — VORG live at Arkana Festival"></iframe>
       <div class="lk"><a class="pg" href="./lab/ep-24-vorg/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep-24-vorg" target="_blank" rel="noopener" data-i18n="lab_news2_listen">↳ listen to ep.24 on soundcloud</a></div>
     </div>
   </div>
@@ -340,7 +341,7 @@ document.addEventListener('click', function(e){
       <p class="quote" data-i18n="lab_news_quote">"Some journeys deserve no monument.<br>They deserve to be played loud."</p>
     </div>
     <div class="emb">
-      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2379305402&color=%23ff7a18&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" loading="lazy" title="Padang Lab Series EP.23 — Noctusense 10 Years on Padang"></iframe>
+      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2379305402&color=%23b5643f&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" loading="lazy" title="Padang Lab Series EP.23 — Noctusense 10 Years on Padang"></iframe>
       <div class="lk"><a class="pg" href="./lab/ep-23-noctusense/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep-23" target="_blank" rel="noopener" data-i18n="lab_news_listen">↳ listen to ep.23 on soundcloud</a></div>
     </div>
   </div>
@@ -357,18 +358,18 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>08·09·2026</span><span data-i18n="ep24_loc">↳ live in peru</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-24-vorg&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-24-vorg&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-24-vorg/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep-24-vorg" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
-    <div class="ep" style="border-color:rgba(255,122,24,.35)">
-      <span class="num-tag" style="border-color:rgba(255,122,24,.55);color:#ff7a18">EP.23</span>
+    <div class="ep" style="border-color:rgba(181,100,63,.35)">
+      <span class="num-tag" style="border-color:rgba(181,100,63,.55);color:#b5643f">EP.23</span>
       <div class="head">
         <div class="artist"><a href="./lab/ep-23-noctusense/">noctusense</a></div>
         <div class="title" data-i18n="ep23_t">10 Years on Padang · 2016 — 2026</div>
 
         <div class="meta"><span>10·08·2026</span><span data-i18n="ep23_loc">↳ anniversary set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-23&color=%23ff7a18&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-23&color=%23b5643f&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-23-noctusense/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep-23" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -379,7 +380,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>26·05·2026</span><span data-i18n="ep22_loc">↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-22&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-22&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-22-secular-bonzo/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep-22" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -390,7 +391,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>21·03·2026</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/alexalipe&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/alexalipe&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-21-alex-alipe/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/alexalipe" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -401,7 +402,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>19·12·2025</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/champirolls&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/champirolls&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-20-champirolls/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/champirolls" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -412,7 +413,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>24·11·2025</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/mallki&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/mallki&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-19-mallki/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/mallki" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -423,7 +424,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>15·10·2025</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep18-dienstmann-vs-vorg-earthdance-2025-live-recorded&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep18-dienstmann-vs-vorg-earthdance-2025-live-recorded&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-18-dienstmann-vs-vorg/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep18-dienstmann-vs-vorg-earthdance-2025-live-recorded" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -434,7 +435,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>09·10·2025</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-17-algia&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep-17-algia&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-17-algia/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep-17-algia" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -445,7 +446,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>06·08·2025</span><span>Hosted on artist's own SoundCloud (djnaias) but included in padangrec/sets/padang-labs</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/djnaias/hypnotic-psytech-dark-prog-omtara-festival&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/djnaias/hypnotic-psytech-dark-prog-omtara-festival&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-16-naias/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/djnaias/hypnotic-psytech-dark-prog-omtara-festival" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -456,7 +457,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>09·01·2025</span><span>Hosted on artist's own SoundCloud (fabio-rodrigo-kirch) but included in padangrec/sets/padang-labs</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/fabio-rodrigo-kirch/set-exclusivo-padang-records&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/fabio-rodrigo-kirch/set-exclusivo-padang-records&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-15-fabinho/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/fabio-rodrigo-kirch/set-exclusivo-padang-records" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -467,7 +468,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>31·12·2024</span><span>Hosted on artist's own SoundCloud (yazata-official) but included in padangrec/sets/padang-labs</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/yazata-official/yazata-padang-lab-new-year-mix&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/yazata-official/yazata-padang-lab-new-year-mix&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-14-yazata/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/yazata-official/yazata-padang-lab-new-year-mix" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -478,7 +479,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>17·11·2024</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/dienstmann-vs-vorg&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/dienstmann-vs-vorg&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-13-dienstmann-vs-vorg/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/dienstmann-vs-vorg" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -489,7 +490,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>27·06·2023</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep12-macedo-free-download&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep12-macedo-free-download&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-12-macedo/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep12-macedo-free-download" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -500,7 +501,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>20·12·2022</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/anaislin&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/anaislin&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-11-anais-lin/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/anaislin" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -511,7 +512,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>02·11·2022</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/dienstmann&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/dienstmann&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-10-dienstmann/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/dienstmann" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -522,7 +523,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>24·09·2022</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep7-papi-gonzo&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep7-papi-gonzo&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-9-papi-gonzo/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep7-papi-gonzo" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -533,7 +534,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>05·08·2022</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/campselisis&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/campselisis&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-8-camps-elisis/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/campselisis" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -544,7 +545,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>06·06·2022</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep7-st-i-x&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep7-st-i-x&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-7-st-i-x/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep7-st-i-x" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -555,7 +556,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>22·09·2021</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/patternsuk&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/patternsuk&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-6-patterns/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/patternsuk" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -566,7 +567,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>30·06·2020</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep5-noctusense&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep5-noctusense&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-5-noctusense/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep5-noctusense" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -577,7 +578,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>22·04·2020</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep4-symetric&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-lab-series-ep4-symetric&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-4-symetric/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-lab-series-ep4-symetric" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep">
@@ -588,7 +589,7 @@ document.addEventListener('click', function(e){
         
         <div class="meta"><span>11·02·2020</span><span>↳ studio set</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-labs-series-ep-3-caus&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-labs-series-ep-3-caus&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-3-caus/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-labs-series-ep-3-caus" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -599,7 +600,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>09·07·2019</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-labs-series-ep2&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-labs-series-ep2&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-2-ritalin-child/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-labs-series-ep2" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
     <div class="ep live">
@@ -610,7 +611,7 @@ document.addEventListener('click', function(e){
         <span class="live-tag">● live</span>
         <div class="meta"><span>01·07·2019</span><span>↳ live recorded</span></div>
       </div>
-      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-labs-serie-ep1-headweller&color=%23ff2bd6&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
+      <div class="embed"><iframe src="https://w.soundcloud.com/player/?url=https://soundcloud.com/padangrec/padang-labs-serie-ep1-headweller&color=%238f4a32&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" allow="autoplay" loading="lazy"></iframe></div>
       <div class="ft"><a class="pg" href="./lab/ep-1-headweller/" data-i18n="lab_ep_page">↳ episode page</a><a href="https://soundcloud.com/padangrec/padang-labs-serie-ep1-headweller" target="_blank" rel="noopener">↳ listen on sc</a></div>
     </div>
   </div>

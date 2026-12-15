@@ -177,7 +177,7 @@ function viewTicket() {
   </article>
   <section class="listen">
     <h3>${esc(L.listen)}</h3>
-    <div class="pl"><iframe loading="lazy" title="${esc(a.title)}" src="https://bandcamp.com/EmbeddedPlayer/album=${esc(a.album_id)}/size=large/bgcol=181a1b/linkcol=c4ff3d/tracklist=false/artwork=none/transparent=true/" seamless></iframe></div>
+    <div class="pl"><iframe loading="lazy" title="${esc(a.title)}" src="https://bandcamp.com/EmbeddedPlayer/album=${esc(a.album_id)}/size=large/bgcol=181a1b/linkcol=d9d2c0/tracklist=false/artwork=none/transparent=true/" seamless></iframe></div>
   </section>
   <section class="how">
     <h3>${esc(L.how)}</h3>

@@ -384,7 +384,7 @@ const RELEASE_CSS = `
 .rel-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start}
 .rel-cover{border:1px solid rgba(255,255,255,.08);background:var(--bg-2)}
 .rel-cover img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
-.rel-cat{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--neon-1);border:1px solid rgba(196,255,61,.4);padding:5px 10px}
+.rel-cat{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--neon-1);border:1px solid rgba(217,210,192,.4);padding:5px 10px}
 .rel-info h1{margin:18px 0 10px;font-family:'Major Mono Display',monospace;font-weight:400;font-size:clamp(34px,5vw,64px);line-height:.95;letter-spacing:-.02em;text-transform:lowercase}
 .rel-artist{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim)}
 .rel-artist a{color:var(--ink)}.rel-artist a:hover{color:var(--neon-1)}
@@ -411,7 +411,7 @@ const RELEASE_CSS = `
 .rel-about .cr{white-space:pre-line;margin-top:24px;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.8;color:var(--ink-dim)}
 .ar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
 .ar-card{display:block;border:1px solid rgba(255,255,255,.08);background:var(--bg-2);transition:transform .25s,border-color .25s}
-.ar-card:hover{transform:translateY(-3px);border-color:rgba(196,255,61,.5)}
+.ar-card:hover{transform:translateY(-3px);border-color:rgba(217,210,192,.5)}
 .ar-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .ar-card .t{padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);line-height:1.5}
 .ar-card .t small{display:block;color:var(--ink-dim);font-size:9px;letter-spacing:.25em;margin-top:4px}
@@ -510,7 +510,7 @@ ${more.map(x => `      <a class="ar-card" href="${P}/release/${x.slug}/"><img sr
 
   <h2 data-i18n="rel_listen">${L('rel_listen')}</h2>
   <section class="rel-player">
-    <iframe loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=${r.album_id}/size=large/bgcol=181a1b/linkcol=c4ff3d/tracklist=true/artwork=small/transparent=true/" seamless title="${escAttr(artistText + ' — ' + r.title)}"><a href="${r.url}">${escText(r.title)}</a></iframe>
+    <iframe loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=${r.album_id}/size=large/bgcol=181a1b/linkcol=d9d2c0/tracklist=true/artwork=small/transparent=true/" seamless title="${escAttr(artistText + ' — ' + r.title)}"><a href="${r.url}">${escText(r.title)}</a></iframe>
   </section>
 
   <section class="rel-tracks">
@@ -708,7 +708,7 @@ const LAB_CSS = `
 .rel-tracks ol.free li{grid-template-columns:3em 1fr}
 .lab-who{display:grid;gap:16px}
 .lab-who a{display:grid;grid-template-columns:96px 1fr;gap:22px;align-items:center;padding:18px;border:1px solid rgba(255,255,255,.08);background:var(--bg-2);transition:border-color .25s}
-.lab-who a:hover{border-color:rgba(196,255,61,.5)}
+.lab-who a:hover{border-color:rgba(217,210,192,.5)}
 .lab-who .av{width:96px;height:96px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;font-family:'Major Mono Display',monospace;font-size:28px;color:#fff}
 .lab-who .av img{width:100%;height:100%;object-fit:cover}
 .lab-who b{display:block;font-family:'Major Mono Display',monospace;font-weight:400;font-size:24px;text-transform:lowercase;color:var(--ink)}
@@ -804,7 +804,7 @@ ${ps.map(p => `      <p>${p}</p>`).join('\n')}${q ? `
 
   <h2 data-i18n="rel_listen">${L('rel_listen')}</h2>
   <section class="rel-player">
-    <iframe loading="lazy" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(player)}&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" title="${escAttr(`Padang Lab Series EP.${e.ep} — ${e.title}`)}"></iframe>
+    <iframe loading="lazy" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(player)}&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" title="${escAttr(`Padang Lab Series EP.${e.ep} — ${e.title}`)}"></iframe>
   </section>
 ${story}${tracks.length ? `
   <section class="rel-tracks">
@@ -917,7 +917,7 @@ function loadBios() {
   vm.runInContext(read('i18n-bios.js'), ctx, { filename: 'i18n-bios.js' });
   return ctx.window.PADANG_BIOS || {};
 }
-const PALETTE = [['#ff2bd6', '#42e8ff'], ['#c4ff3d', '#ff2bd6'], ['#42e8ff', '#ff7a18'], ['#ff7a18', '#c4ff3d'], ['#ff2bd6', '#c4ff3d'], ['#42e8ff', '#ff2bd6'], ['#c4ff3d', '#42e8ff'], ['#ff7a18', '#ff2bd6']];
+const PALETTE = [['#8f4a32', '#5f6a4a'], ['#d9d2c0', '#8f4a32'], ['#5f6a4a', '#b5643f'], ['#b5643f', '#d9d2c0'], ['#8f4a32', '#d9d2c0'], ['#5f6a4a', '#8f4a32'], ['#d9d2c0', '#5f6a4a'], ['#b5643f', '#8f4a32']];
 const initials = n => n.replace(/[^A-Za-zÀ-ÿ&]/g, ' ').trim().split(/\s+/).map(w => w[0] || '').join('').slice(0, 2);
 const stripTags = s => String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 function excerpt(s, max) {
@@ -952,7 +952,7 @@ const ARTIST_CSS = `
 .ar .crumb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:28px}
 .ar .crumb a:hover{color:var(--neon-1)}
 .ar-head{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.08)}
-.ar-av{position:relative;width:220px;height:220px;border-radius:50%;overflow:hidden;background-color:#1a1a2a;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15),0 0 60px -14px rgba(196,255,61,.35);display:flex;align-items:center;justify-content:center;font-family:'Major Mono Display',monospace;font-size:64px;color:#fff;text-transform:lowercase;letter-spacing:-.02em}
+.ar-av{position:relative;width:220px;height:220px;border-radius:50%;overflow:hidden;background-color:#1a1a2a;box-shadow:none;display:flex;align-items:center;justify-content:center;font-family:'Major Mono Display',monospace;font-size:64px;color:#fff;text-transform:lowercase;letter-spacing:-.02em}
 .ar-av img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.15) contrast(1.05)}
 .ar-av .ini{display:none}.ar-av.nf .ini{display:block}
 .ar-info h1{font-family:'Major Mono Display',monospace;font-weight:400;font-size:clamp(36px,6vw,72px);line-height:.95;letter-spacing:-.02em;text-transform:lowercase;color:var(--ink)}
@@ -962,12 +962,12 @@ const ARTIST_CSS = `
 .ar-links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 18px;border:1px solid rgba(255,255,255,.18);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);transition:border-color .2s,color .2s}
 .ar-links a:hover{border-color:var(--neon-1);color:var(--neon-1)}
 .ar h2{font-family:'JetBrains Mono',monospace;font-weight:400;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--neon-2);margin:48px 0 18px;display:flex;align-items:center;gap:16px}
-.ar h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(196,255,61,.5),transparent)}
+.ar h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(217,210,192,.5),transparent)}
 .ar-bio p{font-size:16px;line-height:1.7;font-weight:300;color:var(--ink);max-width:760px}
 .ar-bio p b{font-weight:500}
 .ar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
 .ar-card{display:block;border:1px solid rgba(255,255,255,.08);background:var(--bg-2);transition:transform .25s,border-color .25s}
-.ar-card:hover{transform:translateY(-3px);border-color:rgba(196,255,61,.5)}
+.ar-card:hover{transform:translateY(-3px);border-color:rgba(217,210,192,.5)}
 .ar-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .ar-card .t{padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);line-height:1.5}
 .ar-card .t small{display:block;color:var(--ink-dim);font-size:9px;letter-spacing:.25em;margin-top:4px}
@@ -975,7 +975,7 @@ const ARTIST_CSS = `
 .ar-sc iframe{display:block;border:0;width:100%;height:380px;background:#181a1b}
 .ar-tv{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .ar-tv a{display:block;border:1px solid rgba(255,255,255,.08);background:var(--bg-2)}
-.ar-tv a:hover{border-color:rgba(196,255,61,.5)}
+.ar-tv a:hover{border-color:rgba(217,210,192,.5)}
 .ar-tv img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .ar-tv span{display:block;padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-dim)}
 .ar .pcomp{max-width:none;padding:0;margin-top:72px}
@@ -1018,7 +1018,7 @@ function renderArtist(a, i, lang, dict, bios, layout, byAlbum, stats) {
   const albums = rel.filter(r => r.slug);
   const card = r => r.slug
     ? `<a class="ar-card" href="${P}/release/${r.slug}/"><img src="${r.cover_url.replace(/_10\.jpg$/, '_7.jpg')}" alt="${escAttr(r.title)}" loading="lazy" width="350" height="350" /><div class="t">${escText(r.title)}<small>${escText(r.released_label)} · ${r.type}</small></div></a>`
-    : `<div class="ar-card emb"><iframe loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=${r.album_id}/size=large/bgcol=181a1b/linkcol=c4ff3d/tracklist=false/artwork=small/transparent=true/" seamless title="${escAttr(r.title)}"></iframe></div>`;
+    : `<div class="ar-card emb"><iframe loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=${r.album_id}/size=large/bgcol=181a1b/linkcol=d9d2c0/tracklist=false/artwork=small/transparent=true/" seamless title="${escAttr(r.title)}"></iframe></div>`;
   const email = a.e === 'D' || !a.e ? 'demos@padangrecords.net' : a.e;
   const scOk = a.s && a.sc && !/\/search\//.test(a.sc);
   const labEps = layout.lab.filter(e => rosterArtists(e.title, layout.roster).includes(a.n));
@@ -1066,7 +1066,7 @@ ${labEps.map(e => `      <a class="ar-card" href="${P}/lab/${labSlug(e)}/">${e.a
 ` : ''}${scOk ? `
   <section class="ar-sc">
     <h2 data-i18n="ar_sc">${L('ar_sc')}</h2>
-    <iframe loading="lazy" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(a.sc)}&color=%23c4ff3d&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" title="${escAttr(a.n)} — SoundCloud"></iframe>
+    <iframe loading="lazy" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(a.sc)}&color=%23d9d2c0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true" allow="autoplay" title="${escAttr(a.n)} — SoundCloud"></iframe>
   </section>
 ` : ''}${a.yt && a.yt.length ? `
   <section>

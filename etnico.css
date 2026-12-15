@@ -1,0 +1,71 @@
+/* PADANG · etnico.css — a linguagem do Bandcamp no site (direção aprovada em 15/12/2026)
+ * Carregado por último em todas as páginas (raiz, idiomas, release, artista, lab).
+ * Underground e minimalista: preto + osso, sem textura por cima da página,
+ * ornamento só onde estrutura: faixas laterais de pucuk rebung e a linha dos títulos.
+ * As cores neon antigas foram trocadas na fonte (osso, ouro velho, terracota, musgo).
+ */
+:root{
+  --gold:#b59a62;              /* ouro velho do songket: só losangos */
+  --band-h:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='20' fill='%23e8e3d6'><path d='M2.5 18 12 2.5 21.5 18' fill='none' stroke='%23e8e3d6' stroke-width='1.3' stroke-linejoin='round'/><path d='M8 15.5 12 10.5 16 15.5Z'/><path d='M0 2.2 2.6 5.6 0 9ZM24 2.2 21.4 5.6 24 9Z' opacity='.8'/><rect y='18' width='24' height='1.3'/></svg>");
+  --band-v:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='24' fill='%23e8e3d6'><g transform='translate(0 24) rotate(-90)'><path d='M2.5 18 12 2.5 21.5 18' fill='none' stroke='%23e8e3d6' stroke-width='1.3' stroke-linejoin='round'/><path d='M8 15.5 12 10.5 16 15.5Z'/><path d='M0 2.2 2.6 5.6 0 9ZM24 2.2 21.4 5.6 24 9Z' opacity='.8'/><rect y='18' width='24' height='1.3'/></g></svg>");
+  --losango:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='26' height='26' fill='%23e8e3d6'><path d='M13 0 26 13 13 26 0 13Z'/><path d='M13 4 22 13 13 22 4 13Z' fill='%23000'/><path d='M13 8 18 13 13 18 8 13Z'/></svg>");
+}
+
+/* ── sem textura por cima da página: as duas camadas fixas viram as faixas laterais ── */
+body::before,body::after{content:""!important;position:fixed!important;inset:0 auto 0 14px!important;width:20px!important;height:auto!important;z-index:40!important;pointer-events:none!important;mix-blend-mode:normal!important;filter:none!important;animation:none!important;background:var(--band-v) 0 0/20px 24px repeat-y!important;opacity:.34!important}
+body::after{inset:0 14px 0 auto!important;transform:scaleX(-1)}
+@media(max-width:1100px){body::before,body::after{display:none!important}}
+
+/* ── brilhos neon saem ── */
+*::-webkit-scrollbar-thumb:hover{box-shadow:none!important}
+
+/* ── menu ── */
+nav{background:rgba(0,0,0,.78)!important;border-bottom-color:rgba(232,227,214,.08)!important}
+nav ul a{white-space:nowrap}
+nav>a,nav .lg-img,nav img{flex-shrink:0}
+@media(max-width:1180px){nav ul a::before{display:none!important}}
+nav ul a::before,nav.open ul a::before{content:""!important;display:inline-block;width:5px;height:5px;margin:0 8px 2px 0!important;background:var(--gold);transform:rotate(45deg);opacity:.55!important;vertical-align:middle}
+.lang-switch button.on{background:transparent!important;color:var(--ink)!important;border-color:var(--ink)!important}
+
+/* ── topo das páginas internas: título em mono caixa alta espaçada, sem degradê ── */
+.hero h1{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--ink)!important;text-shadow:none!important;font-family:'JetBrains Mono',monospace!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:.32em!important;line-height:1.1!important;font-size:clamp(28px,5vw,64px)!important;margin-right:-.32em}
+.hero h1::after{content:"";display:block;width:min(260px,60%);height:15px;margin:26px auto 0;background:var(--band-h) center/18px 15px repeat-x;opacity:.4}
+.hero .pl,.hero .lbl,.hero .badge{border:0!important;background:none!important;backdrop-filter:none!important;border-radius:0!important;padding:0!important;color:var(--ink-dim)!important;letter-spacing:.42em!important;font-size:10px!important;box-shadow:none!important}
+.hero .badge::before{display:none!important}
+.hero .badge{justify-content:center;text-align:center;color:var(--ink-dim)!important}
+.hero .pl::before,.hero .lbl::before{width:6px!important;height:6px!important;border-radius:0!important;background:var(--gold)!important;box-shadow:none!important;transform:rotate(45deg);animation:none!important}
+.hero .tg span,.hero .tg b{color:var(--ink)!important}
+.hero .bl{opacity:.06!important}
+
+/* ── home: preto, casa na névoa, coroa oficial ── */
+.hero .hb{background:#000!important}
+.hero .hb::before{background:url(/img/templo-hero.jpg) center calc(100% - 4vh)/min(1800px,125vw) auto no-repeat!important;filter:none!important;opacity:.95!important}
+.hero:has(.hb)::after{background:radial-gradient(ellipse 70% 60% at 50% 40%,transparent 0%,rgba(0,0,0,.35) 70%,#000 100%)!important}
+.hero:has(.hb) .ct{transform:translateY(-8vh)}
+.hero:has(.hb) .pl::after{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);margin-left:4px}
+.hero:has(.hb) h1{font-size:0!important;line-height:0!important;letter-spacing:0!important;margin:0 auto!important;width:min(300px,52vw);aspect-ratio:1.697;-webkit-mask:url(/img/logo.svg?v=2) center/contain no-repeat;mask:url(/img/logo.svg?v=2) center/contain no-repeat;background-color:var(--ink)!important;filter:drop-shadow(0 6px 30px rgba(0,0,0,.9))}
+.hero:has(.hb) h1::after{display:none}
+.hero:has(.hb) .tg{margin-top:34px!important;letter-spacing:.5em!important;font-size:11px!important}
+@media(max-width:720px){
+  .hero .hb::before{background-size:auto max(300px,40vh)!important;background-position:52% calc(100% - 12vh)!important}
+  .hero:has(.hb) .ct{transform:translateY(-10vh)}
+}
+
+/* ── títulos de seção: losango + caixa alta espaçada + linha de triângulos (o único ornamento repetido) ── */
+.sh .num{font-size:0!important;width:14px;height:14px;background:var(--losango) center/contain no-repeat;opacity:.7;align-self:center}
+.sh h2{font-family:'JetBrains Mono',monospace!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:.38em!important;font-size:clamp(20px,2.4vw,34px)!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+.sh .rule{height:20px!important;background:var(--band-h) 0 0/24px 20px repeat-x!important;opacity:.38}
+@media(max-width:720px){.sh .rule{height:15px!important;background-size:18px 15px!important}}
+
+/* ── molduras com rótulo ── */
+.frm::before{letter-spacing:.42em!important;text-transform:uppercase}
+.plr .frm::before{content:"latest release"!important}
+.tv .frm::before{content:"padangtv"!important}
+.pcomp .frm::before{content:"padang complete"!important}
+
+/* ── títulos grandes de chamada ── */
+.cta h3{background:none!important;-webkit-text-fill-color:var(--ink)!important;font-family:'JetBrains Mono',monospace!important;text-transform:uppercase!important;letter-spacing:.3em!important;font-size:clamp(26px,4vw,54px)!important;line-height:1.2!important}
+
+/* ── fita de nomes e rodapé: losango no lugar da estrela ── */
+.tkr .tp span::after{content:""!important;width:9px;height:9px;background:var(--gold);transform:rotate(45deg);opacity:.7}
+footer .mt{color:var(--ink-dim)!important;font-family:'JetBrains Mono',monospace!important;text-transform:uppercase!important;letter-spacing:.42em!important;font-size:10px!important;opacity:1!important}

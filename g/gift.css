@@ -1,9 +1,9 @@
 /* Padang Records · link-presente (/g/) — página do amigo + painel do DJ */
-:root{--bg:#0a0908;--bg-2:#141210;--bg-3:#1d1a16;--ink:#e8e3d6;--ink-dim:#9a958b;--neon:#c4ff3d;--line:rgba(255,255,255,.1);
+:root{--bg:#0a0908;--bg-2:#141210;--bg-3:#1d1a16;--ink:#e8e3d6;--ink-dim:#9a958b;--neon:#d9d2c0;--line:rgba(255,255,255,.1);
   --mono:'JetBrains Mono',Menlo,Consolas,monospace;--disp:'Major Mono Display','JetBrains Mono',monospace;--sans:'Space Grotesk',Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{min-height:100vh;min-height:100dvh;background:radial-gradient(120% 55% at 50% -12%,rgba(196,255,61,.075),transparent 62%),var(--bg);background-color:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;overflow-x:hidden}
+body{min-height:100vh;min-height:100dvh;background:radial-gradient(120% 55% at 50% -12%,rgba(217,210,192,.075),transparent 62%),var(--bg);background-color:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;overflow-x:hidden}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0,rgba(255,255,255,0) 3px,rgba(0,0,0,.16) 3px,rgba(0,0,0,.16) 4px);mix-blend-mode:multiply}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
@@ -17,10 +17,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 
 main{max-width:520px;margin:0 auto;padding:30px 20px 8px}
 .load{display:flex;justify-content:center;padding:120px 0}
-.load span{width:26px;height:26px;border:2px solid rgba(196,255,61,.2);border-top-color:var(--neon);border-radius:50%;animation:spin .8s linear infinite}
+.load span{width:26px;height:26px;border:2px solid rgba(217,210,192,.2);border-top-color:var(--neon);border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-.demo{display:inline-block;margin-bottom:18px;padding:5px 10px;border:1px dashed rgba(196,255,61,.45);font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--neon)}
+.demo{display:inline-block;margin-bottom:18px;padding:5px 10px;border:1px dashed rgba(217,210,192,.45);font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--neon)}
 .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--neon)}
 .eyebrow::before{content:"// ";opacity:.55}
 h1{font-family:var(--disp);font-weight:400;font-size:clamp(25px,7.4vw,36px);line-height:1.08;letter-spacing:-.02em;text-transform:lowercase;margin:10px 0 24px;overflow-wrap:anywhere}
@@ -29,7 +29,7 @@ h3{display:flex;align-items:center;gap:14px;margin:40px 0 14px;font-family:var(-
 h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--neon),transparent);opacity:.4}
 
 /* ── o presente: um ingresso com a capa em cima e o canhoto embaixo ── */
-.tk{position:relative;background:var(--bg-2);border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 34px 90px -44px rgba(196,255,61,.42)}
+.tk{position:relative;background:var(--bg-2);border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:none}
 .tk.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .tk-cover{aspect-ratio:1/1;background:var(--bg-3)}
@@ -45,7 +45,7 @@ h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--ne
 .tk-row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:16px}
 .lb{display:block;margin-bottom:3px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-dim)}
 .code{font-family:var(--mono);font-size:22px;letter-spacing:.08em;color:var(--neon)}
-.code.hid{color:rgba(196,255,61,.34);letter-spacing:.16em}
+.code.hid{color:rgba(217,210,192,.34);letter-spacing:.16em}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:14px 18px;background:var(--neon);border:1px solid var(--neon);border-radius:4px;color:#0a0908;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:center;cursor:pointer;transition:background .2s,color .2s,transform .1s}
 .btn:active{transform:scale(.985)}
 .btn[disabled]{opacity:.45;cursor:default}
@@ -53,9 +53,9 @@ h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--ne
 .fine{margin-top:12px;font-family:var(--mono);font-size:10px;letter-spacing:.13em;line-height:1.7;text-transform:uppercase;color:var(--ink-dim);text-align:center}
 .fine.go{color:var(--neon)}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:26px 20px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(10,9,8,0),rgba(10,9,8,.95) 38%)}
-.bar .btn{max-width:480px;margin:0 auto;box-shadow:0 12px 44px -12px rgba(196,255,61,.55)}
+.bar .btn{max-width:480px;margin:0 auto;box-shadow:none}
 .has-bar footer{padding-bottom:128px}
-.note{margin-top:12px;padding:10px 12px;border:1px dashed rgba(196,255,61,.35);font-size:13px;line-height:1.5;color:var(--ink-dim)}
+.note{margin-top:12px;padding:10px 12px;border:1px dashed rgba(217,210,192,.35);font-size:13px;line-height:1.5;color:var(--ink-dim)}
 
 .listen .pl{border:1px solid var(--line);background:#181a1b}
 .listen iframe{display:block;width:100%;height:120px;border:0}
@@ -101,7 +101,7 @@ h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--ne
 .sent .who.anon{font-weight:400;color:var(--ink-dim)}
 .sent .when{grid-column:2/4;display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--ink-dim)}
 .pill{padding:4px 9px;border:1px solid rgba(255,255,255,.18);border-radius:99px;font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim);white-space:nowrap}
-.pill.opened{border-color:rgba(196,255,61,.55);color:var(--neon)}
+.pill.opened{border-color:rgba(217,210,192,.55);color:var(--neon)}
 .pill.claimed{background:var(--neon);border-color:var(--neon);color:#0a0908;font-weight:700}
 .again{padding:6px 0;background:none;border:0;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;color:var(--ink-dim);cursor:pointer}
 .empty{padding:14px 2px;font-size:14px;color:var(--ink-dim)}
