@@ -38,15 +38,15 @@ nav ul a::before,nav.open ul a::before{content:""!important;display:inline-block
 .hero .bl{opacity:.06!important}
 
 /* ── home: só a foto da casa, inteira, sem coroa por cima (15/12: "deixamos só a foto da house ali de forma completa") ── */
-.hero:has(.hb){min-height:0!important;height:clamp(420px,66vh,760px)!important;padding:0!important;background:#000!important}
+.hero:has(.hb){min-height:0!important;height:calc(65px + 18.47vw)!important;padding:0!important;background:#000!important}   /* a foto inteira, na proporção dela (2880×532) */
 .hero .hb{background:#000!important}
-.hero .hb::before{inset:65px 0 0 0!important;background:url(/img/templo-hero.jpg?v=3) center/cover no-repeat!important;filter:none!important;opacity:1!important}
-.hero:has(.hb)::after{background:linear-gradient(180deg,rgba(0,0,0,0) 80%,#000 100%)!important}
+.hero .hb::before{inset:65px 0 0 0!important;background:url(/img/templo-hero.jpg?v=3) center bottom/100% auto no-repeat!important;filter:none!important;opacity:1!important}
+.hero:has(.hb)::after{background:linear-gradient(180deg,rgba(0,0,0,0) 85%,#000 100%)!important}
 .hero:has(.hb) .bl{display:none!important}
 .hero:has(.hb) .ct{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}   /* título e lema ficam só para leitor de tela e busca */
 @media(max-width:720px){
-  .hero:has(.hb){height:calc(56px + 46vw)!important}
-  .hero .hb::before{inset:56px 0 0 0!important;background-size:auto 100%!important;background-position:53% 50%!important}
+  .hero:has(.hb){height:calc(56px + 36vw)!important}
+  .hero .hb::before{inset:56px 0 0 0!important;background-size:cover!important;background-position:53% 50%!important}
 }
 
 /* ── títulos de seção: losango + caixa alta espaçada + linha de triângulos (o único ornamento repetido) ── */
