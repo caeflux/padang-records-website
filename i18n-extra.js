@@ -117,7 +117,6 @@
 
     /* ─ footer ─ */
     footer_rights: { pt:"© padang records · 2026 · all signals reserved", en:"© padang records · 2026 · all signals reserved", es:"© padang records · 2026 · todas las señales reservadas", de:"© padang records · 2026 · alle Signale vorbehalten", fr:"© padang records · 2026 · tous signaux réservés", ja:"© padang records · 2026 · all signals reserved" },
-    footer_credit: { pt:"mockup · padang records · concept by carlos eduardo", en:"mockup · padang records · concept by carlos eduardo", es:"mockup · padang records · concepto por carlos eduardo", de:"mockup · padang records · Konzept von Carlos Eduardo", fr:"mockup · padang records · concept par carlos eduardo", ja:"モックアップ · padang records · コンセプト：カルロス・エドゥアルド" },
 
     /* ─ demo form labels ─ */
     demo_guide_h:    { pt:"// antes de enviar · leia", en:"// before sending · read", es:"// antes de enviar · lee", de:"// vor dem Senden · lesen", fr:"// avant d'envoyer · lis", ja:"// 送信前に · 必読" },
