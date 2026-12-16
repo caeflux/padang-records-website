@@ -179,6 +179,19 @@ function syncRelSlugs(html, releases) {
   return html.replace(/<!-- relslug:start -->[\s\S]*?<!-- relslug:end -->/, block);
 }
 
+// home: fita de nomes (.tkr) com os últimos releases do releases.json, mais novo primeiro.
+// A lista vai duas vezes para o loop da animação emendar sem salto. Idempotente.
+const TKR_N = 16;
+function syncTicker(html, releases) {
+  const items = releases.filter(r => r.released).sort((a, b) => b.released.localeCompare(a.released)).slice(0, TKR_N)
+    .map(r => {
+      const title = String(r.title).replace(/\s*\([^)]*\)\s*$/, '');
+      return `<span>${escText(r.artist ? `${title} · ${r.artist}` : title)}</span>`;
+    }).join('');
+  return html.replace(/(<div class="tkr"[^>]*>\s*<div class="tp">)[\s\S]*?(<\/div>\s*<\/div>)/,
+    (all, a, b) => `${a}\n    ${items}\n    ${items}\n  ${b}`);
+}
+
 // contadores de catálogo que o build mantém em dia a partir do releases.json
 function syncCounts(html, n) {
   return html.replace(/(<b class="pc-n">)\d+(<\/b>)/g, `$1${n}$2`)
@@ -196,6 +209,7 @@ function renderPage(template, page, lang, dict, stats, byAlbum, bySlug, store) {
   if (page === 'releases.html' || page === 'index.html') template = tagTypes(linkCards(template, byAlbum), bySlug);
   if (page === 'index.html' || page === 'releases.html') template = coverCards(template, byAlbum, dict, lang);
   template = syncCounts(template, Object.keys(byAlbum).length);
+  if (page === 'index.html') template = syncTicker(template, Object.values(byAlbum));
   if (page === 'shop.html' && store) template = storeCards(template, store, dict, lang);
   if (page === 'roster.html') template = syncRelSlugs(template, Object.values(byAlbum));
   if (page === 'lab.html') template = linkLabCards(template, loadLab());
