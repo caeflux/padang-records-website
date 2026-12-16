@@ -115,7 +115,7 @@ section[data-yr-collapsed="true"] .cta-box{display:none}
 .ev .fest-logo span{font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--ink);opacity:.85;z-index:1;text-shadow:0 1px 2px rgba(0,0,0,.7)}
 @media(max-width:560px){.ev .fest-logo{width:46px;height:46px;margin-bottom:10px}.ev .fest-logo span{font-size:11px}}
 /* enhanced lineup-avs: makes thumbs slightly larger and friendlier */
-.ev .body .lineup-avs a.av{display:flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s;cursor:default}
+.ev .body .lineup-avs a.av{display:flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s;cursor:default}
 .ev .body .lineup-avs a.av:hover{border-color:var(--neon-1);color:var(--ink)}
 .ev .body .lineup-avs a.av img{width:26px;height:26px;border-radius:50%;object-fit:cover;filter:grayscale(.85) contrast(1.05);background:#222;flex-shrink:0}
 .ev .body .lineup-avs a.av.placeholder{padding:3px 12px}
@@ -127,13 +127,13 @@ section[data-yr-collapsed="true"] .cta-box{display:none}
 .ev .body .loc::before{content:"↳ "}
 .ev .arr{font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--ink-dim);transition:color .2s,transform .2s}
 .ev:hover .arr{color:var(--neon-1);transform:translateX(4px)}
-.ev .tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;padding:3px 8px;margin-right:6px}
+.ev .tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:3px 8px;margin-right:6px}
 .ev .tag.live{background:var(--neon-2);color:var(--bg)}
 .ev .tag.fest{background:var(--neon-1);color:var(--bg)}
 .ev .tag.label{background:rgba(255,255,255,.1);color:var(--ink);border:1px solid rgba(255,255,255,.15)}
 /* lineup avatars row — small B&W round photos for lineup artists */
 .ev .lineup-avs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
-.ev .lineup-avs a{display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s}
+.ev .lineup-avs a{display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s}
 .ev .lineup-avs a:hover{border-color:var(--neon-1);color:var(--ink);transform:translateY(-1px)}
 .ev .lineup-avs a img{width:28px;height:28px;border-radius:50%;object-fit:cover;filter:grayscale(.85) contrast(1.05);background:#222;flex-shrink:0}
 .ev .lineup-avs a.placeholder{padding-left:10px}
@@ -155,7 +155,7 @@ footer .mt{margin-top:24px;font-family:'Major Mono Display',monospace;font-size:
 @media(max-width:720px){nav{padding:14px 20px}nav ul{display:none}section{padding:50px 16px}.ev{grid-template-columns:1fr;gap:16px}.ev .arr{display:none}}
 
 .lang-switch{display:flex;gap:2px;margin-left:16px;align-items:center}
-.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
+.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
 .lang-switch button:hover{color:var(--ink);border-color:rgba(217,210,192,.4)}
 .lang-switch button.on{background:var(--neon-1);color:var(--bg);border-color:var(--neon-1)}
 @media(max-width:980px){.lang-switch{display:none}}
@@ -210,13 +210,13 @@ body.nav-open{overflow:hidden}
 /* iPhone SE / very small */
 @media(max-width:380px){
   nav.open ul a{padding:12px 2px;font-size:12px;letter-spacing:.2em}
-  nav.open .lang-switch button{padding:6px 10px;font-size:9px;min-width:34px}
+  nav.open .lang-switch button{padding:6px 10px;font-size:10px;min-width:34px}
 }
 /* events: stack cleanly on mobile */
 @media(max-width:720px){
   .ev{padding:18px 16px}
   .ev .ttl{font-size:18px;line-height:1.3}
-  .ev .d{font-size:9px}
+  .ev .d{font-size:10px}
   .ev .loc,.ev .lineup{font-size:10px;line-height:1.6}
   .past .past-item{padding:14px 16px;font-size:10px}
 }
@@ -229,16 +229,16 @@ body.nav-open{overflow:hidden}
 
 /* Footer compact on mobile — social links closer together */
 @media(max-width:720px){
-  footer{padding:32px 16px 20px;font-size:9px;letter-spacing:.15em}
+  footer{padding:32px 16px 20px;font-size:10px;letter-spacing:.15em}
   footer .row{flex-direction:column;gap:14px;align-items:center;text-align:center}
   footer .so{gap:14px 18px;justify-content:center}
   footer .so a{padding:6px 4px;line-height:1.5;min-height:36px;display:inline-flex;align-items:center}
   footer .mt{font-size:10px;margin-top:18px;letter-spacing:.22em}
-  footer .cp{margin-top:22px;font-size:9px;text-align:center}
+  footer .cp{margin-top:22px;font-size:10px;text-align:center}
 }
 @media(max-width:380px){
   footer .so{gap:10px 14px}
-  footer .so a{font-size:9px}
+  footer .so a{font-size:10px}
 }
 
 /* ─── EVENT MODAL ─── */
@@ -355,15 +355,6 @@ document.addEventListener('click', function(e){
   </div>
 </section>
 
-<section class="notice">
-  <div class="nb">
-    <span class="dot"></span>
-    <div class="msg">
-      <b data-i18n="ev_notice_h">// seção em construção · atualizada constantemente</b>
-      <span data-i18n="ev_notice_p">estamos coletando continuamente novas datas, confirmações de festivais e registros históricos dos artistas Padang. Se você é artista do roster ou organiza um showcase / festival com nomes Padang, envie os detalhes do evento para <a href="mailto:contact@padangrecords.net?subject=EVENT">contact@padangrecords.net</a>.</span>
-    </div>
-  </div>
-</section>
 
 <section data-ev-upcoming="2026">
   <div class="sh"><span class="num">01</span><h2 data-i18n="h_year_2026_upcoming">2026 · próximos</h2><div class="rule"></div><div class="meta" data-i18n="events_year_2026_upcoming_meta">// confirmações para o resto de 2026</div></div>
@@ -504,7 +495,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artists</span>
         <div class="name" data-i18n="ev_bdt26_n">Bucht der Träumer 2026 · Alemanha</div>
         <div class="lineup" data-i18n="ev_bdt26_lu"><b>Datas:</b> 13 — 17 ago · <b>10 palcos</b> · temas Umbria & Lumina · sem anúncio público de lineup ("no fame circus") · <b>Padang confirmado:</b></div>
-        <div class="lineup-avs"><a href="#" class="av" title="Naias"><img loading="lazy" src="https://i1.sndcdn.com/avatars-mysFkf7Uiz8Qwqoe-rtPycA-t500x500.jpg" alt=""><span>Naias</span></a><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Naias"><img loading="lazy" src="https://i1.sndcdn.com/avatars-mysFkf7Uiz8Qwqoe-rtPycA-t500x500.jpg" alt=""><span>Naias</span></a><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_bdt26_loc">alemanha · frankfurt (oder) · helenesee</div>
       </div>
       <span class="arr">→</span>
@@ -560,7 +551,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_kepotopia_n">Kepotopia · Teuchern</div>
         <div class="lineup" data-i18n="ev_kepotopia_lu"><b>Data:</b> 28 ago · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_kepotopia_loc">alemanha · teuchern</div>
       </div>
       <span class="arr">→</span>
@@ -673,7 +664,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_gaia_n">Gaia Connection Festival 2026 · Lagoinha</div>
         <div class="lineup" data-i18n="ev_gaia_lu"><b>Datas:</b> 04 — 08 set · <b>Padang confirmado:</b> Green Waves</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="./img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a></div>
         <div class="loc" data-i18n="ev_gaia_loc">brasil · lagoinha · são paulo</div>
       </div>
       <span class="arr">→</span>
@@ -701,7 +692,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_kali_n">Kali · Piripiri</div>
         <div class="lineup" data-i18n="ev_kali_lu"><b>Datas:</b> 12 — 13 set · <b>Padang confirmado:</b> Green Waves</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="./img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a></div>
         <div class="loc" data-i18n="ev_kali_loc">brasil · piripiri · piauí</div>
       </div>
       <span class="arr">→</span>
@@ -729,7 +720,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_delicious_n">Delicious · Finland</div>
         <div class="lineup" data-i18n="ev_delicious_lu"><b>Data:</b> 03 out · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_delicious_loc">finlândia</div>
       </div>
       <span class="arr">→</span>
@@ -743,7 +734,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artists</span>
         <div class="name" data-i18n="ev_citara_n">Citara · Itabirito</div>
         <div class="lineup" data-i18n="ev_citara_lu"><b>Datas:</b> 10 — 12 out · <b>Padang confirmado:</b> Alex Alipe · Green Waves · Secular Bonzo</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a><a href="#" class="av" title="Secular Bonzo"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4rXAR4CA07BruxM7-knbFeQ-t500x500.jpg" alt=""><span>Secular Bonzo</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="./img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a><a href="#" class="av" title="Secular Bonzo"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4rXAR4CA07BruxM7-knbFeQ-t500x500.jpg" alt=""><span>Secular Bonzo</span></a></div>
         <div class="loc" data-i18n="ev_citara_loc">brasil · itabirito · minas gerais</div>
       </div>
       <span class="arr">→</span>
@@ -757,7 +748,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_groovadelic_n">Groovadelic · Le Zoo</div>
         <div class="lineup" data-i18n="ev_groovadelic_lu"><b>Data:</b> 17 out · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_groovadelic_loc">suíça · genebra · le zoo · l'usine</div>
       </div>
       <span class="arr">→</span>
@@ -771,7 +762,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artists</span>
         <div class="name" data-i18n="ev_aruna_n">Aruna · Itabira</div>
         <div class="lineup" data-i18n="ev_aruna_lu"><b>Datas:</b> 17 — 18 out · <b>Padang confirmado:</b> Alex Alipe · Green Waves</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="./img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a></div>
         <div class="loc" data-i18n="ev_aruna_loc">brasil · itabira · minas gerais</div>
       </div>
       <span class="arr">→</span>
@@ -785,7 +776,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_alpaka_n">Alpaka Showcase · Münster</div>
         <div class="lineup" data-i18n="ev_alpaka_lu"><b>Data:</b> 23 out · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_alpaka_loc">alemanha · münster</div>
       </div>
       <span class="arr">→</span>
@@ -799,7 +790,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_rhabiaes_n">TBA · Spain</div>
         <div class="lineup" data-i18n="ev_rhabiaes_lu"><b>Data:</b> 24 out · <b>Padang confirmado:</b> Rhabia · local a confirmar</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_rhabiaes_loc">espanha</div>
       </div>
       <span class="arr">→</span>
@@ -813,7 +804,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_sumpfblume_n">Sumpfblume · Hameln</div>
         <div class="lineup" data-i18n="ev_sumpfblume_lu"><b>Data:</b> 30 out · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_sumpfblume_loc">alemanha · hameln</div>
       </div>
       <span class="arr">→</span>
@@ -991,7 +982,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_love_n">Love Celebration</div>
         <div class="lineup" data-i18n="ev_love_lu"><b>Data:</b> 30 jul · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_love_loc">local secreto</div>
       </div>
       <span class="arr">↳</span>
@@ -1005,7 +996,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_breminale_n">Breminale · Bremen</div>
         <div class="lineup" data-i18n="ev_breminale_lu"><b>Data:</b> 03 jul · <b>Padang confirmado:</b> Rhabia B2B Lüvenamus · + set na afterparty</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_breminale_loc">alemanha · bremen</div>
       </div>
       <span class="arr">↳</span>
@@ -1019,7 +1010,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_hive_n">Hive Festival · Ferropolis</div>
         <div class="lineup" data-i18n="ev_hive_lu"><b>Data:</b> 20 jun · <b>Padang confirmado:</b> Rhabia B2B LuisM Live</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_hive_loc">alemanha · ferropolis · gräfenhainichen</div>
       </div>
       <span class="arr">↳</span>
@@ -1033,7 +1024,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_fase_n">Fase Gathering</div>
         <div class="lineup" data-i18n="ev_fase_lu"><b>Data:</b> 13 jun · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_fase_loc">alemanha · halle · local secreto</div>
       </div>
       <span class="arr">↳</span>
@@ -1047,7 +1038,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_cityclub_n">City Club · Augsburg</div>
         <div class="lineup" data-i18n="ev_cityclub_lu"><b>Data:</b> 30 mai · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_cityclub_loc">alemanha · augsburg</div>
       </div>
       <span class="arr">↳</span>
@@ -1061,7 +1052,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_kaista_n">Kaista · Finland</div>
         <div class="lineup" data-i18n="ev_kaista_lu"><b>Data:</b> 23 mai · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_kaista_loc">finlândia</div>
       </div>
       <span class="arr">↳</span>
@@ -1075,7 +1066,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_irgendwo_n">Irgendwo · season opening</div>
         <div class="lineup" data-i18n="ev_irgendwo_lu"><b>Data:</b> 09 mai · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_irgendwo_loc">alemanha · bremen</div>
       </div>
       <span class="arr">↳</span>
@@ -1103,7 +1094,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_seasonclosing_n">Season Closing Party</div>
         <div class="lineup" data-i18n="ev_seasonclosing_lu"><b>Data:</b> 28 mar · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_seasonclosing_loc">suíça</div>
       </div>
       <span class="arr">↳</span>
@@ -1117,7 +1108,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_psyindi_n">Psyindi · Laax</div>
         <div class="lineup" data-i18n="ev_psyindi_lu"><b>Data:</b> 07 mar · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_psyindi_loc">suíça · laax</div>
       </div>
       <span class="arr">↳</span>
@@ -1135,7 +1126,7 @@ document.addEventListener('click', function(e){
           <a href="https://shotgun.live/pt-br/artists/djabstractmachine" target="_blank" rel="noopener" class="placeholder">Abstract Machine</a>
           <a href="https://shotgun.live/pt-br/artists/shove" target="_blank" rel="noopener" class="placeholder">shove</a>
           <a href="https://shotgun.live/pt-br/artists/piazermusic" target="_blank" rel="noopener" class="placeholder">PIAZER</a>
-          <a href="https://shotgun.live/pt-br/artists/greenwaveslive" target="_blank" rel="noopener"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt="">Green Waves</a>
+          <a href="https://shotgun.live/pt-br/artists/greenwaveslive" target="_blank" rel="noopener"><img loading="lazy" src="./img/artists/green-waves.jpg" alt="">Green Waves</a>
           <a href="https://shotgun.live/pt-br/artists/alexalipe-music" target="_blank" rel="noopener" class="placeholder">Alex Alipe</a>
           <a href="https://shotgun.live/pt-br/artists/dienstmann" target="_blank" rel="noopener"><img loading="lazy" src="https://i1.sndcdn.com/avatars-M6RzKB42I3Uc9mJl-dJsqcA-t500x500.jpg" alt="">Dienstmann</a>
           <a href="https://shotgun.live/pt-br/artists/vorgmusicbr" target="_blank" rel="noopener"><img loading="lazy" src="https://i1.sndcdn.com/avatars-jB2JbnYKO1TXmSyF-bf7VSg-t500x500.jpg" alt="">VORG</a>
@@ -1157,7 +1148,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_cosmos_n">Cosmos · Dolten</div>
         <div class="lineup" data-i18n="ev_cosmos_lu"><b>Data:</b> 28 fev · <b>Padang confirmado:</b> Rhabia B2B Chandrani</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_cosmos_loc">suíça</div>
       </div>
       <span class="arr">↳</span>
@@ -1171,7 +1162,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_technorebels_n">Techno Rebels · Schlaflos</div>
         <div class="lineup" data-i18n="ev_technorebels_lu"><b>Data:</b> 13 fev · <b>Padang confirmado:</b> Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_technorebels_loc">suíça · aarau · club schlaflos</div>
       </div>
       <span class="arr">↳</span>
@@ -1250,7 +1241,7 @@ document.addEventListener('click', function(e){
         <span class="tag fest">festival</span>
         <div class="name" data-i18n="ev_hadra24_n">Hadra Trance Festival 2024 · 15ª edição</div>
         <div class="lineup" data-i18n="ev_hadra24_lu"><b>Set Padang:</b> Rhabia · <b>4 palcos:</b> Main · Alternative · Live · Dôme · 10.000 público · plan d'eau de vieure</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="./img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_hadra24_loc">frança · vieure · allier</div>
       </div>
       <span class="arr">↳</span>

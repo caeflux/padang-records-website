@@ -390,7 +390,7 @@ const RELEASE_CSS = `
 .rel-artist a{color:var(--ink)}.rel-artist a:hover{color:var(--neon-1)}
 .rel-lead{margin:26px 0;font-size:17px;line-height:1.6;color:var(--ink)}
 .rel-meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 36px;margin:0 0 30px;font-family:'JetBrains Mono',monospace}
-.rel-meta dt{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-dim)}
+.rel-meta dt{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-dim)}
 .rel-meta dd{margin-top:4px;font-size:13px;letter-spacing:.08em;color:var(--ink)}
 .rel-buy{display:flex;flex-wrap:wrap;gap:12px}
 .rel-buy a{display:inline-flex;align-items:center;min-height:44px;padding:12px 22px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.25em;text-transform:uppercase;border:1px solid rgba(255,255,255,.18);transition:border-color .2s,color .2s,background .2s}
@@ -414,7 +414,7 @@ const RELEASE_CSS = `
 .ar-card:hover{transform:translateY(-3px);border-color:rgba(217,210,192,.5)}
 .ar-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .ar-card .t{padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);line-height:1.5}
-.ar-card .t small{display:block;color:var(--ink-dim);font-size:9px;letter-spacing:.25em;margin-top:4px}
+.ar-card .t small{display:block;color:var(--ink-dim);font-size:10px;letter-spacing:.25em;margin-top:4px}
 @media(max-width:860px){.rel{padding:96px 16px 48px}.rel-hero{grid-template-columns:1fr;gap:28px}.rel-meta{gap:8px 24px}}
 @media(max-width:480px){.rel-buy a{flex:1 1 100%;justify-content:center}.rel-meta{grid-template-columns:repeat(2,auto)}}
 `;
@@ -970,7 +970,7 @@ const ARTIST_CSS = `
 .ar-card:hover{transform:translateY(-3px);border-color:rgba(217,210,192,.5)}
 .ar-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
 .ar-card .t{padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);line-height:1.5}
-.ar-card .t small{display:block;color:var(--ink-dim);font-size:9px;letter-spacing:.25em;margin-top:4px}
+.ar-card .t small{display:block;color:var(--ink-dim);font-size:10px;letter-spacing:.25em;margin-top:4px}
 .ar-card.emb iframe{display:block;border:0;width:100%;height:380px}
 .ar-sc iframe{display:block;border:0;width:100%;height:380px;background:#181a1b}
 .ar-tv{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}

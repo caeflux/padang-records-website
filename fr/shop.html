@@ -98,7 +98,7 @@ section{position:relative;padding:60px 32px;z-index:2}
 .ds .art{position:relative;aspect-ratio:1;overflow:hidden;background:#000;display:flex;align-items:center;justify-content:center}
 .ds .art img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .ds:hover .art img{transform:scale(1.05)}
-.ds .tag{position:absolute;top:14px;left:14px;background:rgba(7,7,16,.85);border:1px solid rgba(217,210,192,.3);color:var(--neon-1);font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px;backdrop-filter:blur(8px)}
+.ds .tag{position:absolute;top:14px;left:14px;background:rgba(7,7,16,.85);border:1px solid rgba(217,210,192,.3);color:var(--neon-1);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px;backdrop-filter:blur(8px)}
 .ds .body{padding:22px 22px 18px;border-top:1px solid rgba(255,255,255,.06)}
 .ds .body .name{font-family:'Major Mono Display',monospace;font-size:22px;text-transform:lowercase;letter-spacing:-.01em;line-height:1.1;color:var(--ink)}
 .ds .body .stats{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--ink-dim);text-transform:uppercase;margin-top:10px;display:flex;justify-content:space-between}
@@ -175,7 +175,7 @@ section{position:relative;padding:60px 32px;z-index:2}
 .ds.sp{cursor:default}
 .ds.sp .art{display:flex}
 .ds .sizes{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}
-.ds .sizes .lbl{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim);margin-right:4px}
+.ds .sizes .lbl{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim);margin-right:4px}
 .ds .sz{background:transparent;border:1px solid rgba(255,255,255,.14);color:var(--ink);min-width:36px;height:30px;padding:0 8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;cursor:pointer;transition:all .15s}
 .ds .sz:hover{border-color:rgba(217,210,192,.5)}
 .ds .sz.on{background:var(--neon-1);color:var(--bg);border-color:var(--neon-1)}
@@ -206,7 +206,7 @@ body.ck-open{overflow:hidden}
 .ds .sizes.need{animation:need .9s ease}
 .ds .sizes.need .sz:not(.out){border-color:var(--neon-1);box-shadow:none}
 @keyframes need{0%,100%{transform:translateX(0)}20%{transform:translateX(-4px)}40%{transform:translateX(4px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
-@media(max-width:720px){.ck .bar{gap:8px;padding:0 10px;height:48px;font-size:9px}.ck .bar .note,.ck .bar .lg{display:none}.ck .bar .ttl{flex:1 1 auto}.ck .bar a{padding:7px 8px;letter-spacing:.12em}.ck .bar button.x{min-width:40px;padding:6px 10px}}
+@media(max-width:720px){.ck .bar{gap:8px;padding:0 10px;height:48px;font-size:10px}.ck .bar .note,.ck .bar .lg{display:none}.ck .bar .ttl{flex:1 1 auto}.ck .bar a{padding:7px 8px;letter-spacing:.12em}.ck .bar button.x{min-width:40px;padding:6px 10px}}
 
 /* ── ficha de produto (modal, tudo dentro do site) ── */
 .pm{position:fixed;inset:0;z-index:1100;display:none;align-items:center;justify-content:center;background:rgba(7,7,16,.92);backdrop-filter:blur(10px);padding:20px}
@@ -238,7 +238,7 @@ footer .mt{margin-top:24px;font-family:'Major Mono Display',monospace;font-size:
 @media(max-width:720px){nav{padding:14px 20px}nav ul{display:none}section{padding:40px 16px}.embed iframe{height:600px}}
 
 .lang-switch{display:flex;gap:2px;margin-left:16px;align-items:center}
-.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
+.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
 .lang-switch button:hover{color:var(--ink);border-color:rgba(217,210,192,.4)}
 .lang-switch button.on{background:var(--neon-1);color:var(--bg);border-color:var(--neon-1)}
 @media(max-width:980px){.lang-switch{display:none}}
@@ -293,7 +293,7 @@ body.nav-open{overflow:hidden}
 /* iPhone SE / very small */
 @media(max-width:380px){
   nav.open ul a{padding:12px 2px;font-size:12px;letter-spacing:.2em}
-  nav.open .lang-switch button{padding:6px 10px;font-size:9px;min-width:34px}
+  nav.open .lang-switch button{padding:6px 10px;font-size:10px;min-width:34px}
 }
 /* shop iframes huge on desktop, scale on mobile */
 @media(max-width:720px){
@@ -311,16 +311,16 @@ body.nav-open{overflow:hidden}
 
 /* Footer compact on mobile — social links closer together */
 @media(max-width:720px){
-  footer{padding:32px 16px 20px;font-size:9px;letter-spacing:.15em}
+  footer{padding:32px 16px 20px;font-size:10px;letter-spacing:.15em}
   footer .row{flex-direction:column;gap:14px;align-items:center;text-align:center}
   footer .so{gap:14px 18px;justify-content:center}
   footer .so a{padding:6px 4px;line-height:1.5;min-height:36px;display:inline-flex;align-items:center}
   footer .mt{font-size:10px;margin-top:18px;letter-spacing:.22em}
-  footer .cp{margin-top:22px;font-size:9px;text-align:center}
+  footer .cp{margin-top:22px;font-size:10px;text-align:center}
 }
 @media(max-width:380px){
   footer .so{gap:10px 14px}
-  footer .so a{font-size:9px}
+  footer .so a{font-size:10px}
 }
 </style>
 <!-- Google tag (gtag.js) -->

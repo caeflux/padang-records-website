@@ -115,7 +115,7 @@ section[data-yr-collapsed="true"] .cta-box{display:none}
 .ev .fest-logo span{font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--ink);opacity:.85;z-index:1;text-shadow:0 1px 2px rgba(0,0,0,.7)}
 @media(max-width:560px){.ev .fest-logo{width:46px;height:46px;margin-bottom:10px}.ev .fest-logo span{font-size:11px}}
 /* enhanced lineup-avs: makes thumbs slightly larger and friendlier */
-.ev .body .lineup-avs a.av{display:flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s;cursor:default}
+.ev .body .lineup-avs a.av{display:flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s;cursor:default}
 .ev .body .lineup-avs a.av:hover{border-color:var(--neon-1);color:var(--ink)}
 .ev .body .lineup-avs a.av img{width:26px;height:26px;border-radius:50%;object-fit:cover;filter:grayscale(.85) contrast(1.05);background:#222;flex-shrink:0}
 .ev .body .lineup-avs a.av.placeholder{padding:3px 12px}
@@ -127,13 +127,13 @@ section[data-yr-collapsed="true"] .cta-box{display:none}
 .ev .body .loc::before{content:"↳ "}
 .ev .arr{font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--ink-dim);transition:color .2s,transform .2s}
 .ev:hover .arr{color:var(--neon-1);transform:translateX(4px)}
-.ev .tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;padding:3px 8px;margin-right:6px}
+.ev .tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:3px 8px;margin-right:6px}
 .ev .tag.live{background:var(--neon-2);color:var(--bg)}
 .ev .tag.fest{background:var(--neon-1);color:var(--bg)}
 .ev .tag.label{background:rgba(255,255,255,.1);color:var(--ink);border:1px solid rgba(255,255,255,.15)}
 /* lineup avatars row — small B&W round photos for lineup artists */
 .ev .lineup-avs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
-.ev .lineup-avs a{display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s}
+.ev .lineup-avs a{display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border:1px solid rgba(255,255,255,.08);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);background:rgba(0,0,0,.35);transition:border-color .25s,color .25s,transform .15s}
 .ev .lineup-avs a:hover{border-color:var(--neon-1);color:var(--ink);transform:translateY(-1px)}
 .ev .lineup-avs a img{width:28px;height:28px;border-radius:50%;object-fit:cover;filter:grayscale(.85) contrast(1.05);background:#222;flex-shrink:0}
 .ev .lineup-avs a.placeholder{padding-left:10px}
@@ -155,7 +155,7 @@ footer .mt{margin-top:24px;font-family:'Major Mono Display',monospace;font-size:
 @media(max-width:720px){nav{padding:14px 20px}nav ul{display:none}section{padding:50px 16px}.ev{grid-template-columns:1fr;gap:16px}.ev .arr{display:none}}
 
 .lang-switch{display:flex;gap:2px;margin-left:16px;align-items:center}
-.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
+.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
 .lang-switch button:hover{color:var(--ink);border-color:rgba(217,210,192,.4)}
 .lang-switch button.on{background:var(--neon-1);color:var(--bg);border-color:var(--neon-1)}
 @media(max-width:980px){.lang-switch{display:none}}
@@ -210,13 +210,13 @@ body.nav-open{overflow:hidden}
 /* iPhone SE / very small */
 @media(max-width:380px){
   nav.open ul a{padding:12px 2px;font-size:12px;letter-spacing:.2em}
-  nav.open .lang-switch button{padding:6px 10px;font-size:9px;min-width:34px}
+  nav.open .lang-switch button{padding:6px 10px;font-size:10px;min-width:34px}
 }
 /* events: stack cleanly on mobile */
 @media(max-width:720px){
   .ev{padding:18px 16px}
   .ev .ttl{font-size:18px;line-height:1.3}
-  .ev .d{font-size:9px}
+  .ev .d{font-size:10px}
   .ev .loc,.ev .lineup{font-size:10px;line-height:1.6}
   .past .past-item{padding:14px 16px;font-size:10px}
 }
@@ -229,16 +229,16 @@ body.nav-open{overflow:hidden}
 
 /* Footer compact on mobile — social links closer together */
 @media(max-width:720px){
-  footer{padding:32px 16px 20px;font-size:9px;letter-spacing:.15em}
+  footer{padding:32px 16px 20px;font-size:10px;letter-spacing:.15em}
   footer .row{flex-direction:column;gap:14px;align-items:center;text-align:center}
   footer .so{gap:14px 18px;justify-content:center}
   footer .so a{padding:6px 4px;line-height:1.5;min-height:36px;display:inline-flex;align-items:center}
   footer .mt{font-size:10px;margin-top:18px;letter-spacing:.22em}
-  footer .cp{margin-top:22px;font-size:9px;text-align:center}
+  footer .cp{margin-top:22px;font-size:10px;text-align:center}
 }
 @media(max-width:380px){
   footer .so{gap:10px 14px}
-  footer .so a{font-size:9px}
+  footer .so a{font-size:10px}
 }
 
 /* ─── EVENT MODAL ─── */
@@ -355,15 +355,6 @@ document.addEventListener('click', function(e){
   </div>
 </section>
 
-<section class="notice">
-  <div class="nb">
-    <span class="dot"></span>
-    <div class="msg">
-      <b data-i18n="ev_notice_h">// セクション構築中 · 継続的に更新中</b>
-      <span data-i18n="ev_notice_p">Padang ロスター・アーティストの新しい日程・フェスティバル確定情報・過去の記録を継続的に収集しています。ロスター・アーティスト、または Padang アーティストを含むショーケース／フェスティバル主催者の方は、<a href="mailto:contact@padangrecords.net?subject=EVENT">contact@padangrecords.net</a> までイベント詳細をお送りください。</span>
-    </div>
-  </div>
-</section>
 
 <section data-ev-upcoming="2026">
   <div class="sh"><span class="num">01</span><h2 data-i18n="h_year_2026_upcoming">2026 · 開催予定</h2><div class="rule"></div><div class="meta" data-i18n="events_year_2026_upcoming_meta">// 2026年残りの確定情報</div></div>
@@ -504,7 +495,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artists</span>
         <div class="name" data-i18n="ev_bdt26_n">Bucht der Träumer 2026 · ドイツ</div>
         <div class="lineup" data-i18n="ev_bdt26_lu"><b>日程：</b> 8月13〜17日 · <b>10ステージ</b> · Umbria & Lumina テーマ · ラインナップ非公開（"no fame circus"）· <b>Padang 確定：</b></div>
-        <div class="lineup-avs"><a href="#" class="av" title="Naias"><img loading="lazy" src="https://i1.sndcdn.com/avatars-mysFkf7Uiz8Qwqoe-rtPycA-t500x500.jpg" alt=""><span>Naias</span></a><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Naias"><img loading="lazy" src="https://i1.sndcdn.com/avatars-mysFkf7Uiz8Qwqoe-rtPycA-t500x500.jpg" alt=""><span>Naias</span></a><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_bdt26_loc">ドイツ · フランクフルト（オーダー）· ヘレネ湖</div>
       </div>
       <span class="arr">→</span>
@@ -560,7 +551,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_kepotopia_n">Kepotopia · Teuchern</div>
         <div class="lineup" data-i18n="ev_kepotopia_lu"><b>日程：</b>8月28日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_kepotopia_loc">ドイツ · teuchern</div>
       </div>
       <span class="arr">→</span>
@@ -673,7 +664,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_gaia_n">Gaia Connection Festival 2026 · ラゴイーニャ</div>
         <div class="lineup" data-i18n="ev_gaia_lu"><b>日程：</b>9月4〜8日 · <b>Padang 確定：</b>Green Waves</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="/img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a></div>
         <div class="loc" data-i18n="ev_gaia_loc">ブラジル · ラゴイーニャ · サンパウロ</div>
       </div>
       <span class="arr">→</span>
@@ -701,7 +692,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_kali_n">Kali · ピリピリ</div>
         <div class="lineup" data-i18n="ev_kali_lu"><b>日程：</b>9月12〜13日 · <b>Padang 確定：</b>Green Waves</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Green Waves"><img loading="lazy" src="/img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a></div>
         <div class="loc" data-i18n="ev_kali_loc">ブラジル · ピリピリ · ピアウイ</div>
       </div>
       <span class="arr">→</span>
@@ -729,7 +720,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_delicious_n">Delicious · Finland</div>
         <div class="lineup" data-i18n="ev_delicious_lu"><b>日程：</b>10月3日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_delicious_loc">フィンランド</div>
       </div>
       <span class="arr">→</span>
@@ -743,7 +734,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artists</span>
         <div class="name" data-i18n="ev_citara_n">Citara · イタビリート</div>
         <div class="lineup" data-i18n="ev_citara_lu"><b>日程：</b>10月10〜12日 · <b>Padang 確定：</b>Alex Alipe · Green Waves · Secular Bonzo</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a><a href="#" class="av" title="Secular Bonzo"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4rXAR4CA07BruxM7-knbFeQ-t500x500.jpg" alt=""><span>Secular Bonzo</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="/img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a><a href="#" class="av" title="Secular Bonzo"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4rXAR4CA07BruxM7-knbFeQ-t500x500.jpg" alt=""><span>Secular Bonzo</span></a></div>
         <div class="loc" data-i18n="ev_citara_loc">ブラジル · イタビリート · ミナスジェライス</div>
       </div>
       <span class="arr">→</span>
@@ -757,7 +748,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_groovadelic_n">Groovadelic · Le Zoo</div>
         <div class="lineup" data-i18n="ev_groovadelic_lu"><b>日程：</b>10月17日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_groovadelic_loc">スイス · ジュネーブ · le zoo · l'usine</div>
       </div>
       <span class="arr">→</span>
@@ -771,7 +762,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artists</span>
         <div class="name" data-i18n="ev_aruna_n">Aruna · イタビラ</div>
         <div class="lineup" data-i18n="ev_aruna_lu"><b>日程：</b>10月17〜18日 · <b>Padang 確定：</b>Alex Alipe · Green Waves</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt=""><span>Green Waves</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Alex Alipe"><img loading="lazy" src="https://i1.sndcdn.com/avatars-yQ7pWqWu5z5yvW7C-6HhViA-t500x500.jpg" alt=""><span>Alex Alipe</span></a><a href="#" class="av" title="Green Waves"><img loading="lazy" src="/img/artists/green-waves.jpg" alt=""><span>Green Waves</span></a></div>
         <div class="loc" data-i18n="ev_aruna_loc">ブラジル · イタビラ · ミナスジェライス</div>
       </div>
       <span class="arr">→</span>
@@ -785,7 +776,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_alpaka_n">Alpaka Showcase · Münster</div>
         <div class="lineup" data-i18n="ev_alpaka_lu"><b>日程：</b>10月23日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_alpaka_loc">ドイツ · münster</div>
       </div>
       <span class="arr">→</span>
@@ -799,7 +790,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_rhabiaes_n">TBA · Spain</div>
         <div class="lineup" data-i18n="ev_rhabiaes_lu"><b>日程：</b>10月24日 · <b>Padang 確定：</b>Rhabia · 会場は後日発表</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_rhabiaes_loc">スペイン</div>
       </div>
       <span class="arr">→</span>
@@ -813,7 +804,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_sumpfblume_n">Sumpfblume · Hameln</div>
         <div class="lineup" data-i18n="ev_sumpfblume_lu"><b>日程：</b>10月30日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_sumpfblume_loc">ドイツ · hameln</div>
       </div>
       <span class="arr">→</span>
@@ -991,7 +982,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_love_n">Love Celebration</div>
         <div class="lineup" data-i18n="ev_love_lu"><b>日程：</b>7月30日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_love_loc">シークレットロケーション</div>
       </div>
       <span class="arr">↳</span>
@@ -1005,7 +996,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_breminale_n">Breminale · Bremen</div>
         <div class="lineup" data-i18n="ev_breminale_lu"><b>日程：</b>7月3日 · <b>Padang 確定：</b>Rhabia B2B Lüvenamus · アフターパーティーでもプレイ</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_breminale_loc">ドイツ · ブレーメン</div>
       </div>
       <span class="arr">↳</span>
@@ -1019,7 +1010,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_hive_n">Hive Festival · Ferropolis</div>
         <div class="lineup" data-i18n="ev_hive_lu"><b>日程：</b>6月20日 · <b>Padang 確定：</b>Rhabia B2B LuisM Live</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_hive_loc">ドイツ · ferropolis · gräfenhainichen</div>
       </div>
       <span class="arr">↳</span>
@@ -1033,7 +1024,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_fase_n">Fase Gathering</div>
         <div class="lineup" data-i18n="ev_fase_lu"><b>日程：</b>6月13日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_fase_loc">ドイツ · ハレ · シークレットロケーション</div>
       </div>
       <span class="arr">↳</span>
@@ -1047,7 +1038,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_cityclub_n">City Club · Augsburg</div>
         <div class="lineup" data-i18n="ev_cityclub_lu"><b>日程：</b>5月30日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_cityclub_loc">ドイツ · augsburg</div>
       </div>
       <span class="arr">↳</span>
@@ -1061,7 +1052,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_kaista_n">Kaista · Finland</div>
         <div class="lineup" data-i18n="ev_kaista_lu"><b>日程：</b>5月23日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_kaista_loc">フィンランド</div>
       </div>
       <span class="arr">↳</span>
@@ -1075,7 +1066,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_irgendwo_n">Irgendwo · season opening</div>
         <div class="lineup" data-i18n="ev_irgendwo_lu"><b>日程：</b>5月9日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_irgendwo_loc">ドイツ · ブレーメン</div>
       </div>
       <span class="arr">↳</span>
@@ -1103,7 +1094,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_seasonclosing_n">Season Closing Party</div>
         <div class="lineup" data-i18n="ev_seasonclosing_lu"><b>日程：</b>3月28日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_seasonclosing_loc">スイス</div>
       </div>
       <span class="arr">↳</span>
@@ -1117,7 +1108,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_psyindi_n">Psyindi · Laax</div>
         <div class="lineup" data-i18n="ev_psyindi_lu"><b>日程：</b>3月7日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_psyindi_loc">スイス · laax</div>
       </div>
       <span class="arr">↳</span>
@@ -1135,7 +1126,7 @@ document.addEventListener('click', function(e){
           <a href="https://shotgun.live/pt-br/artists/djabstractmachine" target="_blank" rel="noopener" class="placeholder">Abstract Machine</a>
           <a href="https://shotgun.live/pt-br/artists/shove" target="_blank" rel="noopener" class="placeholder">shove</a>
           <a href="https://shotgun.live/pt-br/artists/piazermusic" target="_blank" rel="noopener" class="placeholder">PIAZER</a>
-          <a href="https://shotgun.live/pt-br/artists/greenwaveslive" target="_blank" rel="noopener"><img loading="lazy" src="https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg" alt="">Green Waves</a>
+          <a href="https://shotgun.live/pt-br/artists/greenwaveslive" target="_blank" rel="noopener"><img loading="lazy" src="/img/artists/green-waves.jpg" alt="">Green Waves</a>
           <a href="https://shotgun.live/pt-br/artists/alexalipe-music" target="_blank" rel="noopener" class="placeholder">Alex Alipe</a>
           <a href="https://shotgun.live/pt-br/artists/dienstmann" target="_blank" rel="noopener"><img loading="lazy" src="https://i1.sndcdn.com/avatars-M6RzKB42I3Uc9mJl-dJsqcA-t500x500.jpg" alt="">Dienstmann</a>
           <a href="https://shotgun.live/pt-br/artists/vorgmusicbr" target="_blank" rel="noopener"><img loading="lazy" src="https://i1.sndcdn.com/avatars-jB2JbnYKO1TXmSyF-bf7VSg-t500x500.jpg" alt="">VORG</a>
@@ -1157,7 +1148,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_cosmos_n">Cosmos · Dolten</div>
         <div class="lineup" data-i18n="ev_cosmos_lu"><b>日程：</b>2月28日 · <b>Padang 確定：</b>Rhabia B2B Chandrani</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_cosmos_loc">スイス</div>
       </div>
       <span class="arr">↳</span>
@@ -1171,7 +1162,7 @@ document.addEventListener('click', function(e){
         <span class="tag label">padang artist</span>
         <div class="name" data-i18n="ev_technorebels_n">Techno Rebels · Schlaflos</div>
         <div class="lineup" data-i18n="ev_technorebels_lu"><b>日程：</b>2月13日 · <b>Padang 確定：</b>Rhabia</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_technorebels_loc">スイス · アーラウ · club schlaflos</div>
       </div>
       <span class="arr">↳</span>
@@ -1250,7 +1241,7 @@ document.addEventListener('click', function(e){
         <span class="tag fest">festival</span>
         <div class="name" data-i18n="ev_hadra24_n">Hadra Trance Festival 2024 · 第15回</div>
         <div class="lineup" data-i18n="ev_hadra24_lu"><b>Padang セット：</b> Rhabia · <b>4ステージ：</b> Main · Alternative · Live · Dôme · 1万人来場 · plan d'eau de vieure</div>
-        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg" alt=""><span>Rhabia</span></a></div>
+        <div class="lineup-avs"><a href="#" class="av" title="Rhabia"><img loading="lazy" src="/img/artists/rhabia.jpg" alt=""><span>Rhabia</span></a></div>
         <div class="loc" data-i18n="ev_hadra24_loc">フランス · ヴィユール · アリエ</div>
       </div>
       <span class="arr">↳</span>

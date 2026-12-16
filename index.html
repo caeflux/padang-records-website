@@ -139,7 +139,7 @@ section{position:relative;padding:120px 32px;z-index:2}
 .ap .body{position:relative;z-index:2;padding:18px;display:flex;flex-direction:column;gap:4px}
 .ap .nm{font-family:'Major Mono Display',monospace;font-size:22px;text-transform:lowercase;letter-spacing:-.01em;line-height:1}
 .ap .cy{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.25em;color:var(--neon-1);text-transform:uppercase}
-.ap .tg{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.15em;color:rgba(255,255,255,.6);text-transform:uppercase;margin-top:4px}
+.ap .tg{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;color:rgba(255,255,255,.6);text-transform:uppercase;margin-top:4px}
 .ap.cta{background:linear-gradient(135deg,var(--neon-2),var(--neon-3));color:var(--bg);align-items:center;justify-content:center;text-align:center;padding:24px}
 .ap.cta::before{display:none}
 .ap.cta .num{font-family:'Major Mono Display',monospace;font-size:42px;line-height:.9;text-transform:lowercase}
@@ -174,16 +174,16 @@ section{position:relative;padding:120px 32px;z-index:2}
 .tv .card .thumb::after{content:"▶";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff;text-shadow:0 0 10px rgba(0,0,0,.7);opacity:.6;transition:opacity .25s}
 .tv .card:hover .thumb::after{opacity:1}
 .tv .card .ttl{padding:10px 12px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;line-height:1.4;color:#e6e6e6;text-transform:uppercase;min-height:54px}
-.tv .card .thumb .vtag{position:absolute;top:8px;left:8px;z-index:3;font-family:'JetBrains Mono',monospace;font-size:8.5px;font-weight:700;letter-spacing:.18em;background:rgba(0,0,0,.78);color:var(--neon-1);padding:3px 7px;border:1px solid rgba(217,210,192,.35);text-transform:uppercase}
+.tv .card .thumb .vtag{position:absolute;top:8px;left:8px;z-index:3;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.18em;background:rgba(0,0,0,.78);color:var(--neon-1);padding:3px 7px;border:1px solid rgba(217,210,192,.35);text-transform:uppercase}
 .tv .card .ttl{display:flex;flex-direction:column;gap:6px}
-.tv .card .ttl .yloc{font-family:'JetBrains Mono',monospace;font-size:8.5px;font-weight:400;letter-spacing:.25em;color:var(--neon-1);opacity:.75;text-transform:uppercase}
+.tv .card .ttl .yloc{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:400;letter-spacing:.25em;color:var(--neon-1);opacity:.75;text-transform:uppercase}
 .tv .info{margin-top:28px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
 .tv .info .lbl{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim)}
 .tv .info .lbl b{color:var(--yt);font-weight:400}
 .tv .info .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;background:var(--yt);color:#fff;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.25em;text-transform:uppercase;transition:transform .2s,box-shadow .3s}
 .tv .info .btn:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(168,56,56,.5)}
 @media(max-width:980px){.tv .grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:720px){.tv .grid{grid-template-columns:repeat(2,1fr);gap:10px}.tv .card .ttl{font-size:9px;padding:8px 10px;min-height:46px}}
+@media(max-width:720px){.tv .grid{grid-template-columns:repeat(2,1fr);gap:10px}.tv .card .ttl{font-size:10px;padding:8px 10px;min-height:46px}}
 @media(max-width:480px){.tv .grid{grid-template-columns:1fr 1fr;gap:8px}.tv .info{grid-template-columns:1fr;text-align:center}}
 
 .cta{text-align:center;padding:160px 32px}
@@ -207,7 +207,7 @@ footer .mt{margin-top:24px;font-family:'Major Mono Display',monospace;font-size:
 @media(max-width:720px){nav{padding:14px 20px}nav ul{display:none}section{padding:80px 20px}.plr .er{grid-template-columns:1fr}.tv .info{grid-template-columns:1fr}.manif .body{font-size:22px}}
 
 .lang-switch{display:flex;gap:2px;margin-left:16px;align-items:center}
-.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
+.lang-switch button{background:transparent;border:1px solid rgba(255,255,255,.1);color:var(--ink-dim);padding:5px 8px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.15em;cursor:pointer;transition:all .15s;line-height:1}
 .lang-switch button:hover{color:var(--ink);border-color:rgba(217,210,192,.4)}
 .lang-switch button.on{background:var(--neon-1);color:var(--bg);border-color:var(--neon-1)}
 @media(max-width:980px){.lang-switch{display:none}}
@@ -265,19 +265,19 @@ body.nav-open{overflow:hidden}
 /* iPhone SE / very small */
 @media(max-width:380px){
   nav.open ul a{padding:12px 2px;font-size:12px;letter-spacing:.2em}
-  nav.open .lang-switch button{padding:6px 10px;font-size:9px;min-width:34px}
+  nav.open .lang-switch button{padding:6px 10px;font-size:10px;min-width:34px}
 }
 /* home: tighter section padding on mobile + manifesto */
 @media(max-width:720px){
   .hero h1{font-size:64px!important}
-  .hero .pl{font-size:9px;padding:6px 10px;margin-bottom:24px}
+  .hero .pl{font-size:10px;padding:6px 10px;margin-bottom:24px}
   .manif .body{font-size:18px!important;line-height:1.4}
   .manif .mt{grid-template-columns:1fr;gap:16px;margin-top:36px;padding-top:24px}
   .manif .mt div b{font-size:16px}
   .arts .gr{gap:2px}
   .arts .gr .ap{min-height:180px}
   .ap .nm{font-size:18px}
-  .ap .cy{font-size:9px}
+  .ap .cy{font-size:10px}
   .plr .frm{padding:16px;margin-top:24px}
   .plr .fe,.plr .fe iframe{height:320px!important;min-height:0}
   .plr .er{grid-template-columns:1fr;gap:10px;margin-top:16px}
@@ -298,16 +298,16 @@ body.nav-open{overflow:hidden}
 
 /* Footer compact on mobile — social links closer together */
 @media(max-width:720px){
-  footer{padding:32px 16px 20px;font-size:9px;letter-spacing:.15em}
+  footer{padding:32px 16px 20px;font-size:10px;letter-spacing:.15em}
   footer .row{flex-direction:column;gap:14px;align-items:center;text-align:center}
   footer .so{gap:14px 18px;justify-content:center}
   footer .so a{padding:6px 4px;line-height:1.5;min-height:36px;display:inline-flex;align-items:center}
   footer .mt{font-size:10px;margin-top:18px;letter-spacing:.22em}
-  footer .cp{margin-top:22px;font-size:9px;text-align:center}
+  footer .cp{margin-top:22px;font-size:10px;text-align:center}
 }
 @media(max-width:380px){
   footer .so{gap:10px 14px}
-  footer .so a{font-size:9px}
+  footer .so a{font-size:10px}
 }
 </style>
 <!-- Google tag (gtag.js) -->
@@ -577,7 +577,7 @@ document.querySelectorAll('nav a[href^="#"]').forEach(a=>{
 
 // ── ROSTER DISPLAY · RANDOMIZED + REAL-TIME ROTATION ──
 // Equilíbrio: todos os artistas alternam-se em destaque com fade 4s
-const HA=[{"n":"Akudama","c":"NZ","p":"https://i1.sndcdn.com/avatars-skMKTrVMeXmRzU7L-9nbWqg-t500x500.jpg"},{"n":"Algia","c":"HU","p":"https://i1.sndcdn.com/avatars-eiIxwPvkUJzZRSkG-BkpfGA-t500x500.jpg"},{"n":"Alternative Roots","c":"PT","p":"https://i1.sndcdn.com/avatars-A4bmlOpuyrbF5sx4-scrzHQ-t500x500.jpg"},{"n":"Anadrome","c":"AU","p":"https://i1.sndcdn.com/avatars-I8sIbeWWJeXW1KEN-cIV8MQ-t500x500.jpg"},{"n":"Anaïs Lin","c":"PT","p":"https://i1.sndcdn.com/avatars-62iIzVZz1xtiY0xJ-QDzuYQ-t500x500.jpg"},{"n":"AOOS","c":"ES","p":"https://i1.sndcdn.com/avatars-BSyZHOqM1EQbkEGU-wNz5wA-t500x500.jpg"},{"n":"Aru","c":"PE","p":"https://i1.sndcdn.com/avatars-3WlnybyU88DMxjjE-v8QqYg-t500x500.jpg"},{"n":"Backendorf","c":"BR","p":"https://i1.sndcdn.com/avatars-oyNdTPJpgiq75VVM-SNdNtA-t500x500.jpg"},{"n":"Bensaid","c":"CL · DE","p":"https://i1.sndcdn.com/avatars-HQ86HbhiuFZMhyae-YtCMGg-t500x500.jpg"},{"n":"Camps Elisis","c":"MX","p":"https://i1.sndcdn.com/avatars-II8LEUARtVGTRmJH-yRaKoQ-t500x500.jpg"},{"n":"Champirolls","c":"FR","p":"https://i1.sndcdn.com/avatars-wWBQ6UcPPF0ukdlq-X7Wr5A-t500x500.jpg"},{"n":"Con Fetti","c":"DE","p":"https://i1.sndcdn.com/avatars-04TYjkyNjLGwxuCJ-Db1ogg-t500x500.jpg"},{"n":"Dienstmann","c":"BR","p":"https://i1.sndcdn.com/avatars-M6RzKB42I3Uc9mJl-dJsqcA-t500x500.jpg"},{"n":"Diorama","c":"AE","p":"https://i1.sndcdn.com/avatars-AQfZY1LoSzyNbyGu-oT7NVw-t500x500.jpg"},{"n":"Fabinho","c":"BR","p":"https://i1.sndcdn.com/avatars-r2bfMQ21RVzXVx5F-yZRzYA-t500x500.jpg"},{"n":"Fevered Shiva","c":"DE","p":"https://i1.sndcdn.com/avatars-1OxTLQle5TLNPZ5G-yjbjPA-t500x500.jpg"},{"n":"Green Waves","c":"BR","p":"https://i1.sndcdn.com/avatars-4kSAR1fFg40ALADO-ozuJCw-t500x500.jpg"},{"n":"Groovy Smoothy","c":"DE","p":"https://i1.sndcdn.com/avatars-JjCz3dp8zKysYOVD-MN8q5Q-t500x500.jpg"},{"n":"Headweller","c":"GR","p":"https://i1.sndcdn.com/avatars-DDbjFo8KL7xIFMma-32l4jA-t500x500.jpg"},{"n":"Jandri","c":"ES","p":"https://i1.sndcdn.com/avatars-DSwxUxNeFY1WufGp-trfMxQ-t500x500.jpg"},{"n":"Jungle Haze","c":"MX","p":"https://i1.sndcdn.com/avatars-7Qkipkqja2O5hFaI-ahA8TQ-t500x500.jpg"},{"n":"Kaylee","c":"CH","p":"https://i1.sndcdn.com/avatars-AzIQ4oJUcfYQGstP-37LCvA-t500x500.jpg"},{"n":"Kilbee","c":"CL","p":"https://i1.sndcdn.com/avatars-Rhs7C6KX7HzGBsuz-PlXsuA-t500x500.jpg"},{"n":"Mallki","c":"PE","p":"https://i1.sndcdn.com/avatars-3tKKLKAGni6zkHlp-vx7vuw-t500x500.jpg"},{"n":"Massive Psy","c":"IR","p":"https://i1.sndcdn.com/avatars-yVcWKgLNfmoL6n49-dKT5PQ-t500x500.jpg"},{"n":"Meerkat","c":"IE","p":"https://i1.sndcdn.com/avatars-XAkVPstr5zSNQV0h-0b18hA-t500x500.jpg"},{"n":"Musgolino","c":"ES","p":"https://i1.sndcdn.com/avatars-sxaWaOuwCFHBZ8Xk-5yKWFw-t500x500.jpg"},{"n":"Myrtox","c":"DE","p":"https://i1.sndcdn.com/avatars-000656172452-33avjn-t500x500.jpg"},{"n":"Naias","c":"PT","p":"https://i1.sndcdn.com/avatars-mysFkf7Uiz8Qwqoe-rtPycA-t500x500.jpg"},{"n":"Niobiun","c":"BR","p":"https://i1.sndcdn.com/avatars-000006234998-1f460v-t500x500.jpg"},{"n":"Nuit Noire","c":"CA","p":"https://i1.sndcdn.com/avatars-RQrS6CmMiFy7pmwk-ygYtJg-t500x500.jpg"},{"n":"Paracozm","c":"BR","p":"https://i1.sndcdn.com/avatars-000327669373-z0l2ru-t500x500.jpg"},{"n":"Psydewise","c":"ZA","p":"https://i1.sndcdn.com/avatars-zxXyo4HRhazA4M1Z-5tGjag-t500x500.jpg"},{"n":"Rhabia","c":"DE","p":"https://i1.sndcdn.com/avatars-WPVyP0mmuVfuQnch-yEL3Yw-t500x500.jpg"},{"n":"Ritalin Child","c":"AR","p":"https://i1.sndcdn.com/avatars-000293588461-1whp2w-t500x500.jpg"},{"n":"Rollercoaster","c":"CL","p":"https://i1.sndcdn.com/avatars-Rhs7C6KX7HzGBsuz-PlXsuA-t500x500.jpg"},{"n":"Noctusense","c":"BR","p":"https://i1.sndcdn.com/avatars-1hJNB5REC8pzWuq6-AOMziQ-t500x500.jpg"},{"n":"Runehk","c":"AR","p":"https://i1.sndcdn.com/artworks-XREzAWJZOFjMzBqO-qFIK1w-t500x500.png"},{"n":"Secular Bonzo","c":"BR","p":"https://i1.sndcdn.com/avatars-4rXAR4CA07BruxM7-knbFeQ-t500x500.jpg"},{"n":"Smokcid","c":"GR","p":"https://i1.sndcdn.com/avatars-6zv707qQknnMDTpI-mTOpcw-t500x500.jpg"},{"n":"Stancke","c":"BR","p":"https://i1.sndcdn.com/avatars-000449352465-kdwg53-t500x500.jpg"},{"n":"Stix","c":"CA","p":"https://i1.sndcdn.com/avatars-0yoJzJqpQIQc8uui-fu1FfQ-t500x500.jpg"},{"n":"Stopless","c":"MX","p":"https://i1.sndcdn.com/avatars-7983zG71enbyO1DH-F2m6PA-t500x500.jpg"},{"n":"Sumerian Droids","c":"CL","p":"https://i1.sndcdn.com/avatars-000107799869-34vgqc-t500x500.jpg"},{"n":"Sundenbock & Maddizin","c":"DE","p":"https://i1.sndcdn.com/avatars-lq4rKRlI8VyFpP5P-OQ0L5A-t500x500.jpg"},{"n":"Symetric","c":"BR","p":"https://i1.sndcdn.com/avatars-dNAPtTesePgaeWUg-D2dKWw-t500x500.jpg"},{"n":"Tekmall","c":"BR","p":"https://i1.sndcdn.com/avatars-UbnaR8SAlOF7x3tr-vc13xg-t500x500.jpg"},{"n":"Tenebra","c":"BR","p":"https://i1.sndcdn.com/avatars-4QG6xPhQXqt0bQSo-Cj6rng-t500x500.jpg"},{"n":"Tystix","c":"ZA","p":"https://i1.sndcdn.com/avatars-fFIGu8BEUwvY2PHV-aRKBbQ-t500x500.jpg"},{"n":"Vorg","c":"BR","p":"https://i1.sndcdn.com/avatars-jB2JbnYKO1TXmSyF-bf7VSg-t500x500.jpg"},{"n":"Yazata","c":"IR","p":"https://i1.sndcdn.com/avatars-4H9iDX4cQyp569Jx-95tolQ-t500x500.jpg"}];
+const HA=[{"n":"Akudama","c":"NZ","p":"https://i1.sndcdn.com/avatars-skMKTrVMeXmRzU7L-9nbWqg-t500x500.jpg"},{"n":"Algia","c":"HU","p":"https://i1.sndcdn.com/avatars-eiIxwPvkUJzZRSkG-BkpfGA-t500x500.jpg"},{"n":"Alternative Roots","c":"PT","p":"https://i1.sndcdn.com/avatars-A4bmlOpuyrbF5sx4-scrzHQ-t500x500.jpg"},{"n":"Anadrome","c":"AU","p":"https://i1.sndcdn.com/avatars-I8sIbeWWJeXW1KEN-cIV8MQ-t500x500.jpg"},{"n":"Anaïs Lin","c":"PT","p":"https://i1.sndcdn.com/avatars-62iIzVZz1xtiY0xJ-QDzuYQ-t500x500.jpg"},{"n":"AOOS","c":"ES","p":"https://i1.sndcdn.com/avatars-BSyZHOqM1EQbkEGU-wNz5wA-t500x500.jpg"},{"n":"Aru","c":"PE","p":"https://i1.sndcdn.com/avatars-3WlnybyU88DMxjjE-v8QqYg-t500x500.jpg"},{"n":"Backendorf","c":"BR","p":"https://i1.sndcdn.com/avatars-oyNdTPJpgiq75VVM-SNdNtA-t500x500.jpg"},{"n":"Bensaid","c":"CL · DE","p":"https://i1.sndcdn.com/avatars-HQ86HbhiuFZMhyae-YtCMGg-t500x500.jpg"},{"n":"Camps Elisis","c":"MX","p":"https://i1.sndcdn.com/avatars-II8LEUARtVGTRmJH-yRaKoQ-t500x500.jpg"},{"n":"Champirolls","c":"FR","p":"https://i1.sndcdn.com/avatars-wWBQ6UcPPF0ukdlq-X7Wr5A-t500x500.jpg"},{"n":"Con Fetti","c":"DE","p":"https://i1.sndcdn.com/avatars-04TYjkyNjLGwxuCJ-Db1ogg-t500x500.jpg"},{"n":"Dienstmann","c":"BR","p":"https://i1.sndcdn.com/avatars-M6RzKB42I3Uc9mJl-dJsqcA-t500x500.jpg"},{"n":"Diorama","c":"AE","p":"https://i1.sndcdn.com/avatars-AQfZY1LoSzyNbyGu-oT7NVw-t500x500.jpg"},{"n":"Fabinho","c":"BR","p":"https://i1.sndcdn.com/avatars-r2bfMQ21RVzXVx5F-yZRzYA-t500x500.jpg"},{"n":"Fevered Shiva","c":"DE","p":"https://i1.sndcdn.com/avatars-1OxTLQle5TLNPZ5G-yjbjPA-t500x500.jpg"},{"n":"Green Waves","c":"BR","p":"./img/artists/green-waves.jpg"},{"n":"Groovy Smoothy","c":"DE","p":"https://i1.sndcdn.com/avatars-JjCz3dp8zKysYOVD-MN8q5Q-t500x500.jpg"},{"n":"Headweller","c":"GR","p":"https://i1.sndcdn.com/avatars-DDbjFo8KL7xIFMma-32l4jA-t500x500.jpg"},{"n":"Jandri","c":"ES","p":"https://i1.sndcdn.com/avatars-DSwxUxNeFY1WufGp-trfMxQ-t500x500.jpg"},{"n":"Jungle Haze","c":"MX","p":"https://i1.sndcdn.com/avatars-7Qkipkqja2O5hFaI-ahA8TQ-t500x500.jpg"},{"n":"Kaylee","c":"CH","p":"https://i1.sndcdn.com/avatars-AzIQ4oJUcfYQGstP-37LCvA-t500x500.jpg"},{"n":"Kilbee","c":"CL","p":"https://i1.sndcdn.com/avatars-Rhs7C6KX7HzGBsuz-PlXsuA-t500x500.jpg"},{"n":"Mallki","c":"PE","p":"https://i1.sndcdn.com/avatars-3tKKLKAGni6zkHlp-vx7vuw-t500x500.jpg"},{"n":"Massive Psy","c":"IR","p":"https://i1.sndcdn.com/avatars-yVcWKgLNfmoL6n49-dKT5PQ-t500x500.jpg"},{"n":"Meerkat","c":"IE","p":"https://i1.sndcdn.com/avatars-XAkVPstr5zSNQV0h-0b18hA-t500x500.jpg"},{"n":"Musgolino","c":"ES","p":"https://i1.sndcdn.com/avatars-sxaWaOuwCFHBZ8Xk-5yKWFw-t500x500.jpg"},{"n":"Myrtox","c":"DE","p":"https://i1.sndcdn.com/avatars-000656172452-33avjn-t500x500.jpg"},{"n":"Naias","c":"PT","p":"https://i1.sndcdn.com/avatars-mysFkf7Uiz8Qwqoe-rtPycA-t500x500.jpg"},{"n":"Niobiun","c":"BR","p":"https://i1.sndcdn.com/avatars-000006234998-1f460v-t500x500.jpg"},{"n":"Nuit Noire","c":"CA","p":"https://i1.sndcdn.com/avatars-RQrS6CmMiFy7pmwk-ygYtJg-t500x500.jpg"},{"n":"Paracozm","c":"BR","p":"https://i1.sndcdn.com/avatars-000327669373-z0l2ru-t500x500.jpg"},{"n":"Psydewise","c":"ZA","p":"https://i1.sndcdn.com/avatars-zxXyo4HRhazA4M1Z-5tGjag-t500x500.jpg"},{"n":"Rhabia","c":"DE","p":"./img/artists/rhabia.jpg"},{"n":"Ritalin Child","c":"AR","p":"https://i1.sndcdn.com/avatars-000293588461-1whp2w-t500x500.jpg"},{"n":"Rollercoaster","c":"CL","p":"https://i1.sndcdn.com/avatars-Rhs7C6KX7HzGBsuz-PlXsuA-t500x500.jpg"},{"n":"Noctusense","c":"BR","p":"./img/artists/noctusense.jpg"},{"n":"Runehk","c":"AR","p":"https://i1.sndcdn.com/artworks-XREzAWJZOFjMzBqO-qFIK1w-t500x500.png"},{"n":"Secular Bonzo","c":"BR","p":"https://i1.sndcdn.com/avatars-4rXAR4CA07BruxM7-knbFeQ-t500x500.jpg"},{"n":"Smokcid","c":"GR","p":"https://i1.sndcdn.com/avatars-6zv707qQknnMDTpI-mTOpcw-t500x500.jpg"},{"n":"Stancke","c":"BR","p":"https://i1.sndcdn.com/avatars-000449352465-kdwg53-t500x500.jpg"},{"n":"Stix","c":"CA","p":"https://i1.sndcdn.com/avatars-0yoJzJqpQIQc8uui-fu1FfQ-t500x500.jpg"},{"n":"Stopless","c":"MX","p":"https://i1.sndcdn.com/avatars-7983zG71enbyO1DH-F2m6PA-t500x500.jpg"},{"n":"Sumerian Droids","c":"CL","p":"https://i1.sndcdn.com/avatars-000107799869-34vgqc-t500x500.jpg"},{"n":"Symetric","c":"BR","p":"https://i1.sndcdn.com/avatars-dNAPtTesePgaeWUg-D2dKWw-t500x500.jpg"},{"n":"Tekmall","c":"BR","p":"https://i1.sndcdn.com/avatars-UbnaR8SAlOF7x3tr-vc13xg-t500x500.jpg"},{"n":"Tenebra","c":"BR","p":"https://i1.sndcdn.com/avatars-4QG6xPhQXqt0bQSo-Cj6rng-t500x500.jpg"},{"n":"Tystix","c":"ZA","p":"./img/artists/tystix.jpg"},{"n":"Vorg","c":"BR","p":"https://i1.sndcdn.com/avatars-jB2JbnYKO1TXmSyF-bf7VSg-t500x500.jpg"},{"n":"Yazata","c":"IR","p":"https://i1.sndcdn.com/avatars-4H9iDX4cQyp569Jx-95tolQ-t500x500.jpg"}];
 
 const SLOTS=11;          // 11 cards de artista
 const FADE_MS=4000;      // duração do crossfade (combina com CSS transition 4s)

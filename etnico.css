@@ -79,3 +79,25 @@ footer .mt{color:var(--ink-dim)!important;font-family:'JetBrains Mono',monospace
 .hero:has(.hb) ~ #tv .player:hover iframe,.hero:has(.hb) ~ #tv .player.on iframe{filter:none}
 /* home sem newsletter (15/12: "retire o newsletter da página inicial"); o bloco continua no index.html porque o build copia para as páginas de release */
 .hero:has(.hb) ~ #nl{display:none!important}
+
+/* ── revisão de design 15/12/2026 ── */
+/* 1. destaques: o tom escuro da troca de cores (#3a3633) sumia no preto; ouro velho lê a 7:1 */
+:root{--neon-2:#b59a62}
+/* 2. PadangTV sem o vermelho do YouTube: preto, osso e ouro como o resto da home */
+.tv .frm{border-color:rgba(217,210,192,.14)!important;background:rgba(10,9,8,.5)!important}
+.tv .card:hover,.tv .card.active{border-color:rgba(217,210,192,.55)!important;box-shadow:none!important}
+.tv .info .lbl b{color:var(--ink)!important}
+.tv .info .btn{background:transparent!important;color:var(--ink)!important;border:1px solid rgba(217,210,192,.45)!important;box-shadow:none!important}
+.tv .info .btn:hover{background:#d9d2c0!important;color:#0a0908!important}
+.modal .body .yt-card:hover,.modal .body .yt-card.playing{border-color:rgba(217,210,192,.55)!important;box-shadow:none!important}
+.modal .body .yt-card:hover .yt-thumb::after{background:linear-gradient(180deg,transparent,rgba(0,0,0,.35))!important}
+.modal .body .yt-play{background:rgba(10,9,8,.6)!important;border:1px solid rgba(217,210,192,.6);color:var(--ink)!important}
+.modal .body .yt-card:hover .yt-label{color:var(--ink)!important}
+/* 4. celular: play pequeno no canto da capa em vez do disco grande; PadangTV com 8 vídeos */
+@media(hover:none),(max-width:720px){
+  .r .emb.cov .pl{left:auto!important;top:auto!important;right:8px;bottom:8px;transform:none!important;width:30px!important;height:30px!important;font-size:10px!important;background:rgba(10,9,8,.6)!important;color:var(--ink)!important;border:1px solid rgba(217,210,192,.55);box-shadow:none!important;opacity:1!important}
+}
+@media(max-width:720px){#tvGrid .card:nth-child(n+9){display:none}}
+/* 5. catálogo inteiro em preto e branco, cor no mouse ou tocando (a página de cada release continua colorida) */
+.r .emb.cov img{filter:grayscale(1) contrast(1.05) brightness(.82);transition:filter .6s ease}
+.r:hover .emb.cov img,.r:focus-within .emb.cov img,.r.playing .emb.cov img{filter:none}
