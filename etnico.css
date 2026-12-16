@@ -70,3 +70,12 @@ footer .mt{color:var(--ink-dim)!important;font-family:'JetBrains Mono',monospace
 
 /* ── respiro entre seções: menos vão (pedido de 15/12) ── */
 @media(min-width:721px){section{padding-top:72px;padding-bottom:72px}}
+
+/* ── home: capas e vídeos em preto e branco, cor só no mouse (15/12: "coloridas somente quando passar o mouse por cima... e os vídeos a mesma coisa") ── */
+.hero:has(.hb) ~ #r .emb.cov img,.hero:has(.hb) ~ #tv .card .thumb img{filter:grayscale(1) contrast(1.05) brightness(.82);transition:filter .6s ease,opacity .25s,transform .4s}
+.hero:has(.hb) ~ #r .r:hover .emb.cov img,.hero:has(.hb) ~ #r .r:focus-within .emb.cov img,.hero:has(.hb) ~ #r .r.playing .emb.cov img,
+.hero:has(.hb) ~ #tv .card:hover .thumb img,.hero:has(.hb) ~ #tv .card:focus-visible .thumb img{filter:none}
+.hero:has(.hb) ~ #tv .player iframe{filter:grayscale(1) contrast(1.05);transition:filter .6s ease}
+.hero:has(.hb) ~ #tv .player:hover iframe,.hero:has(.hb) ~ #tv .player.on iframe{filter:none}
+/* home sem newsletter (15/12: "retire o newsletter da página inicial"); o bloco continua no index.html porque o build copia para as páginas de release */
+.hero:has(.hb) ~ #nl{display:none!important}

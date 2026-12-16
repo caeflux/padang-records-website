@@ -354,7 +354,6 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
 </script>
 <script src="/track.js" defer></script>
 <link rel="stylesheet" href="/blocks.css?v=20261015h" />
-<script src="/newsletter.js" defer></script>
 <script src="/player.js" defer></script>
 <link rel="stylesheet" href="/etnico.css?v=1" />
 </head>
@@ -468,26 +467,14 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
   </div>
 </section>
 
-<section id="s" class="plr">
-  <div class="sh"><span class="num">04</span><h2 data-i18n="h_latest_signal">señal más reciente</h2><div class="rule"></div></div>
-  <div class="frm">
-    <div class="tk"><span class="nw" data-i18n="now_playing">sonando ahora //</span><span class="nm">Various Artists — Nyctophilia III</span></div>
-    <div class="fe"><iframe style="border:0;width:100%;height:380px" src="https://bandcamp.com/EmbeddedPlayer/album=3459826971/size=large/bgcol=181a1b/linkcol=d9d2c0/tracklist=true/artwork=small/transparent=true/" seamless><a href="https://padang.bandcamp.com/album/nyctophilia-iii">Nyctophilia III</a></iframe></div>
-    <div class="er">
-      <a href="https://padang.bandcamp.com/" target="_blank" data-i18n="bc_catalog_link">↳ catálogo bandcamp</a>
-      <a href="https://soundcloud.com/padangrec" target="_blank" data-i18n="sc_listen_link">↳ soundcloud</a>
-      <a href="#tv" data-i18n="yt_padangtv_link">↳ padangtv</a>
-    </div>
-  </div>
-</section>
 
 <section id="tv" class="tv">
-  <div class="sh"><span class="num">05</span><h2 data-i18n="h_padangtv">padangtv</h2><div class="rule"></div><div class="meta">// official channel · live sets · previews · padang lab series · DJ recordings</div></div>
+  <div class="sh"><span class="num">04</span><h2 data-i18n="h_padangtv">padangtv</h2><div class="rule"></div><div class="meta">// official channel · live sets · previews · padang lab series · DJ recordings</div></div>
   <div class="frm">
     <div class="player">
-      <iframe id="tvFrame" src="https://www.youtube.com/embed/wRscsoU8qJM?modestbranding=1&rel=0&playsinline=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe id="tvFrame" src="https://www.youtube.com/embed/YzTk3XxhbRE?modestbranding=1&rel=0&playsinline=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
-    <div class="now"><span data-i18n="tv_now">// reproduciendo //</span> <b id="tvNow">SECULAR BONZO @ Pulsar Festival 2026 · Full Set</b></div>
+    <div class="now"><span data-i18n="tv_now">// reproduciendo //</span> <b id="tvNow">GREEN WAVES @ Ometeotl Festival 2026 · Full Set</b></div>
     <div class="grid" id="tvGrid"></div>
     <div class="info">
       <span class="lbl" data-i18n="tv_streaming">// live sets · previews · lab series · <b>@padangrecords</b></span>
@@ -498,6 +485,7 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
 <script>
 (function(){
   const VIDS=[
+    {id:"YzTk3XxhbRE",t:"GREEN WAVES @ Ometeotl Festival 2026 · Full Set",tag:"FULL SET",y:"2026 · MX · 1:48:33"},
     {id:"wRscsoU8qJM",t:"SECULAR BONZO @ Pulsar Festival 2026 · Full Set",tag:"FULL SET",y:"2026 · BR · 1:34:37"},
     {id:"jW7aiINMpgo",t:"Anaïs-Lin · Boom Festival 2025 — Alchemy Circle",tag:"BOOM FESTIVAL",y:"2025 · PT · 2:29:32"},
     {id:"hR7tpBw4q2A",t:"Padang Lab Series EP.21 · Alex Alipe @ Syncronic Padang × Blacklite",tag:"LAB EP",y:"2026 · BR · 1:00:22"},
@@ -512,13 +500,14 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
     {id:"_GcRk1BU-_4",t:"Paracozm LIVE @ Origens Gathering 2023",tag:"LIVE",y:"2023 · BR · 1:04:12"},
     {id:"B1U4Qvxn-AI",t:"Sumerian Droids · Dark Prog @ 3 Dimensions",tag:"LIVE",y:"2022 · CL"},
     {id:"JdxCTVidefc",t:"Tekmall @ Earthdance Festival",tag:"FESTIVAL",y:"2021 · BR"},
-    {id:"CL25Rrxc4rE",t:"Vorg · Live Stream for Ecotribe Festival",tag:"STREAMING",y:"2020 · BR"},
     {id:"6LhfpnIBCGk",t:"Paracozm @ Origens Gathering 2020 (BSTV)",tag:"LIVE",y:"2020 · BR · 1:03:01"}
   ];
   const grid=document.getElementById('tvGrid');
   const frame=document.getElementById('tvFrame');
   const now=document.getElementById('tvNow');
   if(!grid||!frame) return;
+  // vídeo começa em preto e branco; fica colorido quando alguém dá play (clique dentro do player tira o foco da página)
+  window.addEventListener('blur',function(){ if(document.activeElement===frame) frame.parentNode.classList.add('on'); });
   VIDS.forEach((v,i)=>{
     const c=document.createElement('div');
     c.className='card'+(i===0?' active':'');
@@ -530,6 +519,7 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
     c.innerHTML='<div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt="" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg\'"><span class="vtag">'+v.tag+'</span></div><div class="ttl">'+v.t+'<span class="yloc">'+v.y+'</span></div>';
     const activate=function(){
       frame.src='https://www.youtube.com/embed/'+v.id+'?autoplay=1&modestbranding=1&rel=0&playsinline=1';
+      frame.parentNode.classList.add('on');
       now.textContent=v.t;
       grid.querySelectorAll('.card').forEach(x=>x.classList.remove('active'));
       c.classList.add('active');
@@ -544,6 +534,8 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
 })();
 </script>
 
+
+<!-- newsletter: escondida na home (etnico.css), mas fica aqui porque o build-i18n.js copia este bloco para as páginas de release -->
 <section id="nl" class="nl rv">
   <div class="nl-box">
     <div class="nl-h" data-i18n="nl_title">lanzamientos nuevos, antes que nadie. Sin spam.</div>
@@ -559,11 +551,6 @@ try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: r
   </div>
 </section>
 
-<section id="c" class="cta rv">
-  <h3 data-i18n="cta_demo_h">envía tu<br/>demo.</h3>
-  <p data-i18n="cta_demo_p">// ¿quieres contratar un artista? · ¿quieres enviar una demo?</p>
-  <a class="btn" href="mailto:demos@padangrecords.net" data-i18n="cta_demo_btn">enviar demo →</a>
-</section>
 
 <footer>
   <div class="row">
