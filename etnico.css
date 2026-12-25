@@ -112,3 +112,17 @@ footer .mt{color:var(--ink-dim)!important;font-family:'JetBrains Mono',monospace
 /* 5. catálogo inteiro em preto e branco, cor no mouse ou tocando (a página de cada release continua colorida) */
 .r .emb.cov img{filter:grayscale(1) contrast(1.05) brightness(.82);transition:filter .6s ease}
 .r:hover .emb.cov img,.r:focus-within .emb.cov img,.r.playing .emb.cov img{filter:none}
+
+/* ── 25/12/2026: "no border no limits", "mais minimalismo e elegância, mistério" (mesma linha da v12 do Bandcamp) ──
+ * saem as faixas laterais, as faixas de triângulos da fita e dos títulos e os losangos do menu;
+ * fica o preto, um fio fino onde precisa separar e um losango pequeno por título */
+body::before,body::after{display:none!important}
+nav ul a::before,nav.open ul a::before{display:none!important}
+.hero h1::after{width:56px!important;height:1px!important;margin-top:30px!important;background:rgba(232,227,214,.35)!important;opacity:1!important}
+.sh .num{width:9px!important;height:9px!important;opacity:.55!important}
+.sh .rule{height:1px!important;background:linear-gradient(90deg,rgba(232,227,214,.22),rgba(232,227,214,0))!important;opacity:1!important}
+.tkr{padding:18px 0!important;margin-inline:0!important}
+.tkr::before,.tkr::after{display:none!important}
+.tkr .tp{font-size:15px!important;letter-spacing:.32em!important;text-transform:uppercase}
+.tkr .tp span{color:var(--ink-dim)!important;gap:34px!important;padding-right:34px}
+.tkr .tp span::after{width:4px!important;height:4px!important;background:var(--gold)!important;opacity:.6!important;-webkit-mask:none!important;mask:none!important;transform:rotate(45deg)}
